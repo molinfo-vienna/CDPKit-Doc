@@ -242,9 +242,9 @@ Static Public Attributes</h2></td></tr>
 <tr class="memitem:a0cc58ff075af92072738ff4ab607a709"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1ControlParameter.html#a0cc58ff075af92072738ff4ab607a709">MOL2_OUTPUT_FORMAL_CHARGES</a> = <a class="el" href="classCDPL_1_1Base_1_1LookupKey.html">CDPL.Base.LookupKey</a>('MOL2_OUTPUT_FORMAL_CHARGES')</td></tr>
 <tr class="memdesc:a0cc58ff075af92072738ff4ab607a709"><td class="mdescLeft">&#160;</td><td class="mdescRight">Specifies whether to emit formal atomic charges in the partial charge column when generating <em>Sybyl MOL2</em> output.  <a href="classCDPL_1_1Chem_1_1ControlParameter.html#a0cc58ff075af92072738ff4ab607a709">More...</a><br /></td></tr>
 <tr class="separator:a0cc58ff075af92072738ff4ab607a709"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aa7e698b6732f55c69ac492e547fdddd6"><td class="memItemLeft" align="right" valign="top"><a id="aa7e698b6732f55c69ac492e547fdddd6"></a>
-&#160;</td><td class="memItemRight" valign="bottom"><b>COMMENT_IS_NAME</b> = <a class="el" href="classCDPL_1_1Base_1_1LookupKey.html">CDPL.Base.LookupKey</a>('XYZ_COMMENT_IS_NAME')</td></tr>
-<tr class="separator:aa7e698b6732f55c69ac492e547fdddd6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af8149214a0b09353486bafe1bfb6ae69"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1ControlParameter.html#af8149214a0b09353486bafe1bfb6ae69">XYZ_COMMENT_IS_NAME</a> = <a class="el" href="classCDPL_1_1Base_1_1LookupKey.html">CDPL.Base.LookupKey</a>('XYZ_COMMENT_IS_NAME')</td></tr>
+<tr class="memdesc:af8149214a0b09353486bafe1bfb6ae69"><td class="mdescLeft">&#160;</td><td class="mdescRight">Specifies whether to treat the comment line of an <em>XYZ</em> record as the molecule name on data I/O.  <a href="classCDPL_1_1Chem_1_1ControlParameter.html#af8149214a0b09353486bafe1bfb6ae69">More...</a><br /></td></tr>
+<tr class="separator:af8149214a0b09353486bafe1bfb6ae69"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa65716931c4c64283937ae32baf1df0a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1ControlParameter.html#aa65716931c4c64283937ae32baf1df0a">XYZ_PERCEIVE_CONNECTIVITY</a> = <a class="el" href="classCDPL_1_1Base_1_1LookupKey.html">CDPL.Base.LookupKey</a>('XYZ_PERCEIVE_CONNECTIVITY')</td></tr>
 <tr class="memdesc:aa65716931c4c64283937ae32baf1df0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Specifies whether to perceive bond connectivity from atom 3D coordinates when reading <em>XYZ</em> data.  <a href="classCDPL_1_1Chem_1_1ControlParameter.html#aa65716931c4c64283937ae32baf1df0a">More...</a><br /></td></tr>
 <tr class="separator:aa65716931c4c64283937ae32baf1df0a"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -316,7 +316,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Specifies the dimension of atom coordinates. </p>
 <p>A parameter value of <em>2</em> specifies 2D coordinates and a value of <em>3</em> 3D coordinates. Other values usually trigger the selection of an implementation defined default dimension.</p>
-<p><b>Value Type:</b> <code>std::size_t</code> </p>
+<p><b>Value Type:</b> <code>int</code> </p>
 
 </div>
 </div>
@@ -447,7 +447,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Specifies the separator for <em>SMILES</em>, <em>SMARTS</em>, <em>JME</em> and <em>InChI</em> output data records. </p>
 <p>Typical separators are, for example, space (" "), tab ("\t") or newline ("\n").</p>
-<p><b>Value Type:</b> <code>std::string</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#SMILES">SMILES</a>, <a class="el" href="References.html#SMARTS">SMARTS</a>, <a class="el" href="References.html#JME">JME</a>, <a class="el" href="References.html#INCHI">INCHI</a>] </dd></dl>
+<p><b>Value Type:</b> <code>str</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#SMILES">SMILES</a>, <a class="el" href="References.html#SMARTS">SMARTS</a>, <a class="el" href="References.html#JME">JME</a>, <a class="el" href="References.html#INCHI">INCHI</a>] </dd></dl>
 
 </div>
 </div>
@@ -503,7 +503,7 @@ Static Public Attributes</h2></td></tr>
 <li>if both the atom and bond count of the molecular graph is less than <em>1000</em>, data will be written in the <em>V2000</em> format</li>
 <li>and in the format <em>V3000</em> otherwise</li>
 </ul>
-<p><b>Value Type:</b> <code>unsigned int</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#CTFILE">CTFILE</a>] </dd></dl>
+<p><b>Value Type:</b> <code>int</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#CTFILE">CTFILE</a>] </dd></dl>
 
 </div>
 </div>
@@ -559,7 +559,7 @@ Static Public Attributes</h2></td></tr>
 <li>if both the reactant and product count of the output reaction is less than <em>1000</em>, data will be written in the <em>V2000</em> format</li>
 <li>and in the format <em>V3000</em> otherwise</li>
 </ul>
-<p><b>Value Type:</b> <code>unsigned int</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#CTFILE">CTFILE</a>] </dd></dl>
+<p><b>Value Type:</b> <code>int</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#CTFILE">CTFILE</a>] </dd></dl>
 
 </div>
 </div>
@@ -765,7 +765,7 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Specifies the <em>MDL SD-File</em> structure data entry header used for the conformer energy. </p>
-<p><b>Value Type:</b> <code>std::string</code> </p><dl class="section see"><dt>See also</dt><dd><a class="el" href="classCDPL_1_1Chem_1_1ControlParameter.html#aa5384f2bfc1b9a0aaf74fdc366b31160" title="Specifies whether to output the energy of conformers as an MDL SD-File structure data entry when writ...">Chem.ControlParameter.MDL_OUTPUT_CONF_ENERGY_AS_SD_ENTRY</a>, [<a class="el" href="References.html#CTFILE">CTFILE</a>] </dd></dl>
+<p><b>Value Type:</b> <code>str</code> </p><dl class="section see"><dt>See also</dt><dd><a class="el" href="classCDPL_1_1Chem_1_1ControlParameter.html#aa5384f2bfc1b9a0aaf74fdc366b31160" title="Specifies whether to output the energy of conformers as an MDL SD-File structure data entry when writ...">Chem.ControlParameter.MDL_OUTPUT_CONF_ENERGY_AS_SD_ENTRY</a>, [<a class="el" href="References.html#CTFILE">CTFILE</a>] </dd></dl>
 
 </div>
 </div>
@@ -822,7 +822,7 @@ Static Public Attributes</h2></td></tr>
 <li>"SN"</li>
 </ul>
 <p>The character 'S' denotes the <em>SMILES</em> representation of the molecular graph or reaction, and 'N' the name of the molecular graph/reaction (see <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraphProperty.html#af318579039f670e7b16fe5169f72fc0c" title="Specifies the name (or title) of the molecular graph.">Chem.MolecularGraphProperty.NAME</a> and <a class="el" href="classCDPL_1_1Chem_1_1ReactionProperty.html#a814d2f54df27f119da3cd59932d3bf59" title="Specifies the name (or title) of the reaction.">Chem.ReactionProperty.NAME</a>).</p>
-<p><b>Value Type:</b> <code>std::string</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#SMILES">SMILES</a>] </dd></dl>
+<p><b>Value Type:</b> <code>str</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#SMILES">SMILES</a>] </dd></dl>
 
 </div>
 </div>
@@ -847,7 +847,7 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Specifies the minimum ring size that is required for the specification of ring double bond configurations in generated <em>SMILES</em> strings. </p>
-<p><b>Value Type:</b> <code>std::size_t</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#SMILES">SMILES</a>], <a class="el" href="classCDPL_1_1Chem_1_1ControlParameter.html#a85644130deedf87e478f708c4e9b2b83" title="Specifies whether to generate SMILES strings that also include directional bonds for the definition o...">Chem.ControlParameter.SMILES_OUTPUT_RING_BOND_STEREO</a> </dd></dl>
+<p><b>Value Type:</b> <code>int</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#SMILES">SMILES</a>], <a class="el" href="classCDPL_1_1Chem_1_1ControlParameter.html#a85644130deedf87e478f708c4e9b2b83" title="Specifies whether to generate SMILES strings that also include directional bonds for the definition o...">Chem.ControlParameter.SMILES_OUTPUT_RING_BOND_STEREO</a> </dd></dl>
 
 </div>
 </div>
@@ -1198,7 +1198,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Specifies options for the input of <em>InChI</em> strings. </p>
 <p>Please refer to the <em>InChI C-API</em> documentation [<a class="el" href="References.html#INCHI">INCHI</a>] for further information about the syntax and meaning of the available options.</p>
-<p><b>Value Type:</b> <code>std::string</code> </p>
+<p><b>Value Type:</b> <code>str</code> </p>
 
 </div>
 </div>
@@ -1224,7 +1224,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Specifies options for the output of <em>InChI</em> strings. </p>
 <p>Please refer to the <em>InChI C-API</em> documentation [<a class="el" href="References.html#INCHI">INCHI</a>] for further information about the syntax and meaning of the available options.</p>
-<p><b>Value Type:</b> <code>std::string</code> </p>
+<p><b>Value Type:</b> <code>str</code> </p>
 
 </div>
 </div>
@@ -1350,7 +1350,7 @@ Static Public Attributes</h2></td></tr>
 
 <p>Specifies a format pattern used to derive per-conformer molecule name suffixes from the conformer index. </p>
 <p>The placeholder "%I%" in the pattern will be raplaced by the one-based conformer index and the resulting string is then appended to the molecule name. An empty pattern string disables the suffix.</p>
-<p><b>Value Type:</b> <code>std::string</code> </p>
+<p><b>Value Type:</b> <code>str</code> </p>
 
 </div>
 </div>
@@ -1475,7 +1475,7 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Specifies the charge type to write to the <code>&lt;TRIPOS&gt;MOLECULE</code> block when generating <em>Sybyl MOL2</em> output (see class <a class="el" href="classCDPL_1_1Chem_1_1MOL2ChargeType.html" title="Provides constants for the specification of the atom charge type in Sybyl MOL2 files.">Chem.MOL2ChargeType</a>). </p>
-<p><b>Value Type:</b> <code>unsigned int</code> </p>
+<p><b>Value Type:</b> <code>int</code> </p>
 
 </div>
 </div>
@@ -1525,7 +1525,7 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Specifies the molecule type to write to the <code>&lt;TRIPOS&gt;MOLECULE</code> block when generating <em>Sybyl MOL2</em> output (see class <a class="el" href="classCDPL_1_1Chem_1_1MOL2MoleculeType.html" title="Provides constants for the specification of the molecule type in Sybyl MOL2 files.">Chem.MOL2MoleculeType</a>). </p>
-<p><b>Value Type:</b> <code>unsigned int</code> </p>
+<p><b>Value Type:</b> <code>int</code> </p>
 
 </div>
 </div>
@@ -1577,6 +1577,31 @@ Static Public Attributes</h2></td></tr>
 <p>Specifies whether to emit formal atomic charges in the partial charge column when generating <em>Sybyl MOL2</em> output. </p>
 <p><b>Value Type:</b> <code>bool</code>.</p>
 <dl class="section since"><dt>Since</dt><dd>1.2.3 </dd></dl>
+
+</div>
+</div>
+<a id="af8149214a0b09353486bafe1bfb6ae69"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af8149214a0b09353486bafe1bfb6ae69">&#9670;&nbsp;</a></span>XYZ_COMMENT_IS_NAME</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">CDPL.Chem.ControlParameter.XYZ_COMMENT_IS_NAME = <a class="el" href="classCDPL_1_1Base_1_1LookupKey.html">CDPL.Base.LookupKey</a>('XYZ_COMMENT_IS_NAME')</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Specifies whether to treat the comment line of an <em>XYZ</em> record as the molecule name on data I/O. </p>
+<p><b>Value Type:</b> <code>bool</code> </p><dl class="section since"><dt>Since</dt><dd>1.1 </dd></dl>
 
 </div>
 </div>
@@ -1702,7 +1727,7 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Specifies the XML class URI emitted with the root element when generating <em>CML</em> output. </p>
-<p><b>Value Type:</b> <code>std::string</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#CML">CML</a>]</dd></dl>
+<p><b>Value Type:</b> <code>str</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#CML">CML</a>]</dd></dl>
 <dl class="section since"><dt>Since</dt><dd>1.2 </dd></dl>
 
 </div>

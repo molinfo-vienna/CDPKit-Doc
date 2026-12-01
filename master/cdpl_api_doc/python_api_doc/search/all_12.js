@@ -1,7 +1,7 @@
 var searchData=
 [
-  ['r_4766',['R',['../classCDPL_1_1Chem_1_1AtomConfiguration.html#aba764bd01cf9b7ed7ab17a16a5c96b14',1,'CDPL.Chem.AtomConfiguration.R()'],['../classCDPL_1_1Chem_1_1AtomType.html#a8ed2aceb93d666b5cd181222e003f512',1,'CDPL.Chem.AtomType.R()'],['../classCDPL_1_1Chem_1_1CIPDescriptor.html#a0827b5e29072eba0fc61f20c5870f536',1,'CDPL.Chem.CIPDescriptor.R()']]],
-  ['r_4767',['r',['../classCDPL_1_1Chem_1_1CIPDescriptor.html#ac62866ed99979c4385a9d40d4725d3d3',1,'CDPL::Chem::CIPDescriptor']]],
+  ['r_4766',['r',['../classCDPL_1_1Chem_1_1CIPDescriptor.html#ac62866ed99979c4385a9d40d4725d3d3',1,'CDPL::Chem::CIPDescriptor']]],
+  ['r_4767',['R',['../classCDPL_1_1Chem_1_1AtomConfiguration.html#aba764bd01cf9b7ed7ab17a16a5c96b14',1,'CDPL.Chem.AtomConfiguration.R()'],['../classCDPL_1_1Chem_1_1AtomType.html#a8ed2aceb93d666b5cd181222e003f512',1,'CDPL.Chem.AtomType.R()'],['../classCDPL_1_1Chem_1_1CIPDescriptor.html#a0827b5e29072eba0fc61f20c5870f536',1,'CDPL.Chem.CIPDescriptor.R()']]],
   ['r3d_4768',['R3D',['../classCDPL_1_1Vis_1_1DataFormat.html#ad8a3a9730ed23b4e658c232eea146a45',1,'CDPL::Vis::DataFormat']]],
   ['r3dfeaturecontaineroutputhandler_4769',['R3DFeatureContainerOutputHandler',['../classCDPL_1_1Vis_1_1R3DFeatureContainerOutputHandler.html',1,'CDPL::Vis']]],
   ['r3dfeaturecontainerwriter_4770',['R3DFeatureContainerWriter',['../classCDPL_1_1Vis_1_1R3DFeatureContainerWriter.html',1,'CDPL::Vis']]],
