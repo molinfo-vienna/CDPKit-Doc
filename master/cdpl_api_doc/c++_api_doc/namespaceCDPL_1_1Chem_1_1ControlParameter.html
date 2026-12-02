@@ -132,7 +132,7 @@ Variables</h2></td></tr>
 <tr class="memdesc:ad481ca448309efe61c902016805aabdc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Specifies the <em>MDL SD-File</em> structure data entry header used for the conformer energy.  <a href="namespaceCDPL_1_1Chem_1_1ControlParameter.html#ad481ca448309efe61c902016805aabdc">More...</a><br /></td></tr>
 <tr class="separator:ad481ca448309efe61c902016805aabdc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:add881eeb7a482e7f9503983bcd73d3e0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Chem_2APIPrefix_8hpp.html#addd1f8801b15c51c9417a3eff3212ade">CDPL_CHEM_API</a> const <a class="el" href="classCDPL_1_1Base_1_1LookupKey.html">Base::LookupKey</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceCDPL_1_1Chem_1_1ControlParameter.html#add881eeb7a482e7f9503983bcd73d3e0">MDL_ENABLE_AROMATIC_BOND_TYPES</a></td></tr>
-<tr class="memdesc:add881eeb7a482e7f9503983bcd73d3e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Specifies whether to output the 'aromatic' bond type value (<code>4</code>) in the type field of aromatic bonds when writing molecular graph data in an <em>MDL CTFile</em>-based format. On data reading, the aromaticity flag property of bonds having this type will be set to <code>true</code> and to <code>false</code> if the bond type specifies a defined bond order.  <a href="namespaceCDPL_1_1Chem_1_1ControlParameter.html#add881eeb7a482e7f9503983bcd73d3e0">More...</a><br /></td></tr>
+<tr class="memdesc:add881eeb7a482e7f9503983bcd73d3e0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Specifies whether to output the 'aromatic' bond type value (= <em>4</em>) in the type field of aromatic bonds when writing molecular graph data in an <em>MDL CTFile</em>-based format. On data reading, the aromaticity flag property of bonds having this type will be set to <code>true</code> and to <code>false</code> if the bond type specifies a defined bond order.  <a href="namespaceCDPL_1_1Chem_1_1ControlParameter.html#add881eeb7a482e7f9503983bcd73d3e0">More...</a><br /></td></tr>
 <tr class="separator:add881eeb7a482e7f9503983bcd73d3e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4b50aa81be923b8b7ea9efc2e9f9f3ff"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Chem_2APIPrefix_8hpp.html#addd1f8801b15c51c9417a3eff3212ade">CDPL_CHEM_API</a> const <a class="el" href="classCDPL_1_1Base_1_1LookupKey.html">Base::LookupKey</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceCDPL_1_1Chem_1_1ControlParameter.html#a4b50aa81be923b8b7ea9efc2e9f9f3ff">CHECK_LINE_LENGTH</a></td></tr>
 <tr class="memdesc:a4b50aa81be923b8b7ea9efc2e9f9f3ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Specifies whether to check if data lines exceed the maximum allowed line length when reading or writing data.  <a href="namespaceCDPL_1_1Chem_1_1ControlParameter.html#a4b50aa81be923b8b7ea9efc2e9f9f3ff">More...</a><br /></td></tr>
@@ -467,7 +467,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Specifies whether the stereo parity of atoms shall be ignored when reading or writing data in an <em>MDL CTFile</em>-based format. </p>
-<p>If the parameter is set to <code>true</code>, the stereo parity of atoms will be ignored both on reading (i.e. the read <em>MDL</em> parity of an input atom will not be converted to the corresponding <a class="el" href="classCDPL_1_1Chem_1_1StereoDescriptor.html" title="Data structure for the storage and retrieval of stereochemical information about atoms and bonds.">Chem::StereoDescriptor</a> instance and stored in the <a class="el" href="classCDPL_1_1Chem_1_1Atom.html" title="Abstract base class representing a chemical atom and its bonded neighborhood.">Chem::Atom</a> property <a class="el" href="namespaceCDPL_1_1Chem_1_1AtomProperty.html#aa2f8b6185e308226daaa1b46cec87f1a" title="Specifies the stereochemical descriptor of the atom.">Chem::AtomProperty::STEREO_DESCRIPTOR</a>) and writing (i.e. the property <a class="el" href="namespaceCDPL_1_1Chem_1_1AtomProperty.html#a93c23180934db928d35a5af5d6d5992b" title="Specifies the MDL stereo parity of the atom (see namespace Chem::MDLParity).">Chem::AtomProperty::MDL_PARITY</a> is not written to the corresponding connection table data field).</p>
+<p>If the parameter is set to <code>true</code>, the stereo parity of atoms will be ignored both on reading (i.e. the read <em>MDL</em> parity of an input atom will not be converted to a corresponding <a class="el" href="classCDPL_1_1Chem_1_1StereoDescriptor.html" title="Data structure for the storage and retrieval of stereochemical information about atoms and bonds.">Chem::StereoDescriptor</a> instance that gets stored as value of the property <a class="el" href="namespaceCDPL_1_1Chem_1_1AtomProperty.html#aa2f8b6185e308226daaa1b46cec87f1a" title="Specifies the stereochemical descriptor of the atom.">Chem::AtomProperty::STEREO_DESCRIPTOR</a>) and writing.</p>
 <p><b>Value Type:</b> <code>bool</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#CTFILE">CTFILE</a>] </dd></dl>
 
 </div>
@@ -698,7 +698,7 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Specifies whether to output the 'aromatic' bond type value (<code>4</code>) in the type field of aromatic bonds when writing molecular graph data in an <em>MDL CTFile</em>-based format. On data reading, the aromaticity flag property of bonds having this type will be set to <code>true</code> and to <code>false</code> if the bond type specifies a defined bond order. </p>
+<p>Specifies whether to output the 'aromatic' bond type value (= <em>4</em>) in the type field of aromatic bonds when writing molecular graph data in an <em>MDL CTFile</em>-based format. On data reading, the aromaticity flag property of bonds having this type will be set to <code>true</code> and to <code>false</code> if the bond type specifies a defined bond order. </p>
 <p><b>Value Type:</b> <code>bool</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#CTFILE">CTFILE</a>] </dd></dl>
 <dl class="section since"><dt>Since</dt><dd>1.3 </dd></dl>
 
@@ -725,7 +725,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Specifies whether to check if data lines exceed the maximum allowed line length when reading or writing data. </p>
-<p>If the parameter is set to <code>true</code>, the length of data lines that were read from or have to be written to data encoded in one of the above mentioned formats will be checked against the maximum allowed line length. Lines that exceeded the line length limit are considered as an error condition and cause the input or output operation to fail. If <code>CHECK_LINE_LENGTH</code> is <code>false</code>, the length of data lines will not be checked and has no impact on the success of the performed I/O operation.</p>
+<p>If the parameter is set to <code>true</code>, the length of data lines that were read from or have to be written to data in a line length-restricted format will be checked against the maximum allowed line length. Lines that exceeded the line length limit are considered as an error condition and cause the input or output operation to fail. If <code>CHECK_LINE_LENGTH</code> is <code>false</code>, the length of data lines will not be checked and has no impact on the success of the performed I/O operation.</p>
 <p><b>Value Type:</b> <code>bool</code> </p>
 
 </div>
@@ -810,6 +810,7 @@ Variables</h2></td></tr>
 <p>The data record format is specified by one of the two following format strings:</p><ul>
 <li>"S"</li>
 <li>"SN"</li>
+<li>"NS"</li>
 </ul>
 <p>The character 'S' denotes the <em>SMILES</em> representation of the molecular graph or reaction, and 'N' the name of the molecular graph/reaction (see <a class="el" href="namespaceCDPL_1_1Chem_1_1MolecularGraphProperty.html#a25b9dddc25b4dab4e5c18f4d2b897606" title="Specifies the name (or title) of the molecular graph.">Chem::MolecularGraphProperty::NAME</a> and <a class="el" href="namespaceCDPL_1_1Chem_1_1ReactionProperty.html#a6510084be86df38a661c856c6a54be37" title="Specifies the name (or title) of the reaction.">Chem::ReactionProperty::NAME</a>).</p>
 <p><b>Value Type:</b> <code>std::string</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#SMILES">SMILES</a>] </dd></dl>
@@ -864,7 +865,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Specifies whether to generate <em>SMILES</em> strings with kekulized aromatic rings. </p>
-<p>If the parameter is set to <code>true</code>, aromatic rings will be represented as <em>Kekul&eacute;</em> structures with standard (non-lowercase) atom element symbols and localized bond orders. If the value of <code>SMILES_OUTPUT_KEKULE_FORM</code> is <code>false</code>, the order of localized aromatic bonds is left unspecified and aromatic atoms of type <em>C, N, O, S, Se, Te</em> or <em>As</em> will be indicated by lowercase atom element symbols.</p>
+<p>If the parameter is set to <code>true</code>, aromatic rings will be represented as <em>Kekul&eacute;</em> structures with standard (non-lowercase) atom element symbols and localized bond orders. If the value of <code>SMILES_OUTPUT_KEKULE_FORM</code> is <code>false</code>, the order of localized aromatic bonds is left unspecified and aromatic atoms of type <em>C, N, O, S, P, Se, Te</em> or <em>As</em> will be indicated by lowercase atom element symbols.</p>
 <p><b>Value Type:</b> <code>bool</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#SMILES">SMILES</a>] </dd></dl>
 <dl class="section since"><dt>Since</dt><dd>1.2 </dd></dl>
 
@@ -1052,7 +1053,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Specifies whether to generate molecule <em>SMILES</em> strings that contain atom-atom mapping numbers. </p>
-<p>If the parameter is set to <code>true</code>, the generated <em>SMILES</em> string will specify reaction atom-atom mapping numbers (see <a class="el" href="namespaceCDPL_1_1Chem_1_1AtomProperty.html#a6fc27df2926313ac4007ee81fb316068" title="Specifies the atom-atom mapping ID relating reaction reactant atoms to product atoms.">Chem::AtomProperty::ATOM_MAPPING_ID</a>). If the value of <code>SMILES_OUTPUT_ATOM_MAPPING_ID</code> is <code>false</code>, atom-atom mapping numbers will not be specified.</p>
+<p>If the parameter is set to <code>true</code>, the generated <em>SMILES</em> string will specify reaction atom-atom mapping numbers (see <a class="el" href="namespaceCDPL_1_1Chem_1_1AtomProperty.html#a6fc27df2926313ac4007ee81fb316068" title="Specifies the atom-atom mapping ID relating reaction reactant atoms to product atoms.">Chem::AtomProperty::ATOM_MAPPING_ID</a>). If the value of <code>SMILES_OUTPUT_ATOM_MAPPING_ID</code> is <code>false</code>, atom-atom mapping numbers will not be output.</p>
 <p><b>Value Type:</b> <code>bool</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#SMILES">SMILES</a>] </dd></dl>
 <dl class="section since"><dt>Since</dt><dd>1.2 </dd></dl>
 
@@ -1079,7 +1080,7 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Specifies whether to generate reaction <em>SMILES</em> strings that contain atom-atom mapping numbers. </p>
-<p>If the parameter is set to <code>true</code>, the generated <em>SMILES</em> string will specify reaction atom-atom mapping numbers (see <a class="el" href="namespaceCDPL_1_1Chem_1_1AtomProperty.html#a6fc27df2926313ac4007ee81fb316068" title="Specifies the atom-atom mapping ID relating reaction reactant atoms to product atoms.">Chem::AtomProperty::ATOM_MAPPING_ID</a>). If the value of <code>SMILES_OUTPUT_ATOM_MAPPING_ID</code> is <code>false</code>, atom-atom mapping numbers will not be specified.</p>
+<p>If the parameter is set to <code>true</code>, the generated <em>SMILES</em> string will specify reaction atom-atom mapping numbers (see <a class="el" href="namespaceCDPL_1_1Chem_1_1AtomProperty.html#a6fc27df2926313ac4007ee81fb316068" title="Specifies the atom-atom mapping ID relating reaction reactant atoms to product atoms.">Chem::AtomProperty::ATOM_MAPPING_ID</a>). If the value of <code>SMILES_OUTPUT_ATOM_MAPPING_ID</code> is <code>false</code>, atom-atom mapping numbers will not be output.</p>
 <p><b>Value Type:</b> <code>bool</code> </p><dl class="section see"><dt>See also</dt><dd>[<a class="el" href="References.html#SMILES">SMILES</a>] </dd></dl>
 <dl class="section since"><dt>Since</dt><dd>1.2 </dd></dl>
 
