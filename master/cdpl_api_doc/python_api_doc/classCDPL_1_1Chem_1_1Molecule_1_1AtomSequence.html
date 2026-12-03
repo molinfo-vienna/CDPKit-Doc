@@ -101,8 +101,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a7454dbfb5df16273e33d114ea2edad68"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classCDPL_1_1Chem_1_1Atom.html">Atom</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1Molecule_1_1AtomSequence.html#a7454dbfb5df16273e33d114ea2edad68">__getitem__</a> (int idx)</td></tr>
 <tr class="memdesc:a7454dbfb5df16273e33d114ea2edad68"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the atom at index <em>idx</em>.  <a href="classCDPL_1_1Chem_1_1Molecule_1_1AtomSequence.html#a7454dbfb5df16273e33d114ea2edad68">More...</a><br /></td></tr>
 <tr class="separator:a7454dbfb5df16273e33d114ea2edad68"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a2ac7ad66c48bc1d4a3820c76a3532234"><td class="memItemLeft" align="right" valign="top"><a id="a2ac7ad66c48bc1d4a3820c76a3532234"></a>
-None&#160;</td><td class="memItemRight" valign="bottom"><b>__delitem__</b> (int idx)</td></tr>
+<tr class="memitem:a2ac7ad66c48bc1d4a3820c76a3532234"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1Molecule_1_1AtomSequence.html#a2ac7ad66c48bc1d4a3820c76a3532234">__delitem__</a> (int idx)</td></tr>
+<tr class="memdesc:a2ac7ad66c48bc1d4a3820c76a3532234"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the atom at index <em>idx</em>.  <a href="classCDPL_1_1Chem_1_1Molecule_1_1AtomSequence.html#a2ac7ad66c48bc1d4a3820c76a3532234">More...</a><br /></td></tr>
 <tr class="separator:a2ac7ad66c48bc1d4a3820c76a3532234"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9ac4f56d44f6d4a18b95781614dd868e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1Molecule_1_1AtomSequence.html#a9ac4f56d44f6d4a18b95781614dd868e">__contains__</a> (<a class="el" href="classCDPL_1_1Chem_1_1Atom.html">Atom</a> atom)</td></tr>
 <tr class="memdesc:a9ac4f56d44f6d4a18b95781614dd868e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tells whether the specified atom is part of the atom sequence.  <a href="classCDPL_1_1Chem_1_1Molecule_1_1AtomSequence.html#a9ac4f56d44f6d4a18b95781614dd868e">More...</a><br /></td></tr>
@@ -155,6 +155,39 @@ None&#160;</td><td class="memItemRight" valign="bottom"><b>__delitem__</b> (int 
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>The atom at the specified index.</dd></dl>
+<dl class="exception"><dt>Exceptions</dt><dd>
+  <table class="exception">
+    <tr><td class="paramname"><a class="el" href="classCDPL_1_1Base_1_1IndexError.html" title="Thrown to indicate that an index is out of range.">Base.IndexError</a></td><td>if <em>idx</em> is not in the range [0, <code>len(self)</code>). </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a2ac7ad66c48bc1d4a3820c76a3532234"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ac7ad66c48bc1d4a3820c76a3532234">&#9670;&nbsp;</a></span>__delitem__()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None CDPL.Chem.Molecule.AtomSequence.__delitem__ </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>idx</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Removes the atom at index <em>idx</em>. </p>
+<p>If the specified atom is connected to any other atoms of the molecule then the connecting bonds will also be removed.</p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">idx</td><td>The index of the atom to remove.</td></tr>
+  </table>
+  </dd>
+</dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname"><a class="el" href="classCDPL_1_1Base_1_1IndexError.html" title="Thrown to indicate that an index is out of range.">Base.IndexError</a></td><td>if <em>idx</em> is not in the range [0, <code>len(self)</code>). </td></tr>

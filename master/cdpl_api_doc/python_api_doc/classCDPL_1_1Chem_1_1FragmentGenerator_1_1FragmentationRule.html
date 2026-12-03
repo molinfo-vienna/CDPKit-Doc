@@ -115,10 +115,10 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a93fc509125055651f63d7d2cfe826b77"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the bond substructure match pattern of this rule.  <a href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1FragmentationRule.html#a93fc509125055651f63d7d2cfe826b77">More...</a><br /></td></tr>
 <tr class="separator:a93fc509125055651f63d7d2cfe826b77"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a839f81a33153fc847102edd2b85907fa"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1FragmentationRule.html#a839f81a33153fc847102edd2b85907fa">getID</a> ()</td></tr>
-<tr class="memdesc:a839f81a33153fc847102edd2b85907fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the rule identifier.  <a href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1FragmentationRule.html#a839f81a33153fc847102edd2b85907fa">More...</a><br /></td></tr>
+<tr class="memdesc:a839f81a33153fc847102edd2b85907fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the rule ID.  <a href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1FragmentationRule.html#a839f81a33153fc847102edd2b85907fa">More...</a><br /></td></tr>
 <tr class="separator:a839f81a33153fc847102edd2b85907fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a39edff23c8d7f835d30c058ead6a98c9"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1FragmentationRule.html#a39edff23c8d7f835d30c058ead6a98c9">setID</a> (int id)</td></tr>
-<tr class="memdesc:a39edff23c8d7f835d30c058ead6a98c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the rule identifier.  <a href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1FragmentationRule.html#a39edff23c8d7f835d30c058ead6a98c9">More...</a><br /></td></tr>
+<tr class="memdesc:a39edff23c8d7f835d30c058ead6a98c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the rule ID.  <a href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1FragmentationRule.html#a39edff23c8d7f835d30c058ead6a98c9">More...</a><br /></td></tr>
 <tr class="separator:a39edff23c8d7f835d30c058ead6a98c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="properties"></a>
@@ -135,6 +135,7 @@ Properties</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>A single fragmentation rule, consisting of a bond substructure match pattern and a numeric rule ID. </p>
+<p>In the substructure match pattern the bond to cleave needs to be marked by non-zero <a class="el" href="classCDPL_1_1Chem_1_1AtomProperty.html#af78cb3d94ba753410d0a1154ed9eb664" title="Specifies the atom-atom mapping ID relating reaction reactant atoms to product atoms.">Chem.AtomProperty.ATOM_MAPPING_ID</a> property values (which equal the atom labels) set (see <a class="el" href="namespaceCDPL_1_1Chem.html#aaae7b50532e8c2b6112bc91dd6cef46c" title="Sets the value of the Chem.AtomProperty.ATOM_MAPPING_ID property of the atom atom to id.">Chem.setAtomMappingID()</a>) on the two atoms connected by the bond. </p>
 </div><h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a8779d57d297d6d1db0ccae4ff2dbaec5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8779d57d297d6d1db0ccae4ff2dbaec5">&#9670;&nbsp;</a></span>__init__() <span class="overload">[1/2]</span></h2>
@@ -192,7 +193,7 @@ Properties</h2></td></tr>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">match_ptn</td><td>The bond substructure match pattern (must match a single bond to be cleaved). </td></tr>
-    <tr><td class="paramname">id</td><td>The rule identifier (forwarded to <a class="el" href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1FragmentLink.html#ae0a452f16583d58b53e30a07dd0c6a5c" title="Returns the rule ID that triggered the cleavage of this bond.">FragmentLink.getRuleID()</a> for cleaved bonds). </td></tr>
+    <tr><td class="paramname">id</td><td>The rule ID (forwarded to <a class="el" href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1FragmentLink.html#ae0a452f16583d58b53e30a07dd0c6a5c" title="Returns the rule ID that triggered the cleavage of this bond.">FragmentLink.getRuleID()</a> for cleaved bonds). </td></tr>
   </table>
   </dd>
 </dl>
@@ -309,8 +310,8 @@ Properties</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Returns the rule identifier. </p>
-<dl class="section return"><dt>Returns</dt><dd>The numeric rule ID. </dd></dl>
+<p>Returns the rule ID. </p>
+<dl class="section return"><dt>Returns</dt><dd>The rule ID. </dd></dl>
 
 </div>
 </div>
@@ -330,10 +331,10 @@ Properties</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Sets the rule identifier. </p>
+<p>Sets the rule ID. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">id</td><td>The new numeric rule ID. </td></tr>
+    <tr><td class="paramname">id</td><td>The new rule ID. </td></tr>
   </table>
   </dd>
 </dl>
