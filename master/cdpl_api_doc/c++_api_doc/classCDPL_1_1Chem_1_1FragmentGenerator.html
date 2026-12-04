@@ -103,7 +103,7 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A pattern descriptor specifying bonds that shall not be cleaved.  <a href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1ExcludePattern.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1FragmentationRule.html">FragmentationRule</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A single fragmentation rule, consisting of a bond substructure match pattern and a numeric rule ID.  <a href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1FragmentationRule.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A single fragmentation rule, consisting of a bond substructure match pattern and a numeric rule identifier.  <a href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1FragmentationRule.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1FragmentLink.html">FragmentLink</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Records the connectivity between two fragments produced by a single bond cleavage.  <a href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1FragmentLink.html#details">More...</a><br /></td></tr>
@@ -148,7 +148,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a8865b9ada7e971cd48e9149c68cd189a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Replaces the state of this generator by a copy of the state of <em>gen</em>.  <a href="classCDPL_1_1Chem_1_1FragmentGenerator.html#a8865b9ada7e971cd48e9149c68cd189a">More...</a><br /></td></tr>
 <tr class="separator:a8865b9ada7e971cd48e9149c68cd189a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a904af9ada61196496932cb931d285c34"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1FragmentGenerator.html#a904af9ada61196496932cb931d285c34">addFragmentationRule</a> (const <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraph.html#a3665294513798bda9b0389054c808581">MolecularGraph::SharedPointer</a> &amp;match_ptn, unsigned int rule_id)</td></tr>
-<tr class="memdesc:a904af9ada61196496932cb931d285c34"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers a new fragmentation rule by its bond substructure match pattern and rule ID.  <a href="classCDPL_1_1Chem_1_1FragmentGenerator.html#a904af9ada61196496932cb931d285c34">More...</a><br /></td></tr>
+<tr class="memdesc:a904af9ada61196496932cb931d285c34"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers a new fragmentation rule by its bond substructure match pattern and rule identifier.  <a href="classCDPL_1_1Chem_1_1FragmentGenerator.html#a904af9ada61196496932cb931d285c34">More...</a><br /></td></tr>
 <tr class="separator:a904af9ada61196496932cb931d285c34"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad27a551d0162c4c00eb4e21fbacb3b97"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1FragmentGenerator.html#ad27a551d0162c4c00eb4e21fbacb3b97">addFragmentationRule</a> (const <a class="el" href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1FragmentationRule.html">FragmentationRule</a> &amp;rule)</td></tr>
 <tr class="memdesc:ad27a551d0162c4c00eb4e21fbacb3b97"><td class="mdescLeft">&#160;</td><td class="mdescRight">Appends a copy of the pre-configured fragmentation rule <em>rule</em>.  <a href="classCDPL_1_1Chem_1_1FragmentGenerator.html#ad27a551d0162c4c00eb4e21fbacb3b97">More...</a><br /></td></tr>
@@ -246,7 +246,7 @@ Public Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Generic rule-based molecule fragmentation engine that splits a molecular graph along bonds matching user-defined fragmentation rules. </p>
-<p>Fragmentation rules are added via <a class="el" href="classCDPL_1_1Chem_1_1FragmentGenerator.html#a904af9ada61196496932cb931d285c34" title="Registers a new fragmentation rule by its bond substructure match pattern and rule ID.">addFragmentationRule()</a> (each rule has a substructure pattern describing a bond plus a numeric rule ID). Bonds matching any registered rule are scheduled for splitting, unless a registered exclude pattern overrides the split. The optional fragment filter rejects generated fragments based on a user-supplied predicate. The connectivity between the resulting fragments is exposed via the <a class="el" href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1FragmentLink.html" title="Records the connectivity between two fragments produced by a single bond cleavage.">FragmentLink</a> list, recording for each cleaved bond the indices of the two adjacent fragments, the cleaved bond, the ID of the matching rule and per-side atom labels. </p>
+<p>Fragmentation rules are added via <a class="el" href="classCDPL_1_1Chem_1_1FragmentGenerator.html#a904af9ada61196496932cb931d285c34" title="Registers a new fragmentation rule by its bond substructure match pattern and rule identifier.">addFragmentationRule()</a> (each rule has a substructure pattern describing a bond plus a numeric rule identifier). Bonds matching any registered rule are scheduled for splitting, unless a registered exclude pattern overrides the split. The optional fragment filter rejects generated fragments based on a user-supplied predicate. The connectivity between the resulting fragments is exposed via the <a class="el" href="classCDPL_1_1Chem_1_1FragmentGenerator_1_1FragmentLink.html" title="Records the connectivity between two fragments produced by a single bond cleavage.">FragmentLink</a> list, recording for each cleaved bond the indices of the two adjacent fragments, the cleaved bond, the identifier of the matching rule and per-side atom labels. </p>
 </div><h2 class="groupheader">Member Typedef Documentation</h2>
 <a id="a3f3d34169e3de1324416286b718504b5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3f3d34169e3de1324416286b718504b5">&#9670;&nbsp;</a></span>SharedPointer</h2>
@@ -487,7 +487,7 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Registers a new fragmentation rule by its bond substructure match pattern and rule ID. </p>
+<p>Registers a new fragmentation rule by its bond substructure match pattern and rule identifier. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">match_ptn</td><td>The bond substructure match pattern (must match a single bond to be cleaved). </td></tr>
@@ -771,7 +771,7 @@ Public Member Functions</h2></td></tr>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">match_ptn</td><td>The substructure match pattern. </td></tr>
-    <tr><td class="paramname">rule_id</td><td>The rule ID this exclusion applies to. </td></tr>
+    <tr><td class="paramname">rule_id</td><td>The rule identifier this exclusion applies to. </td></tr>
   </table>
   </dd>
 </dl>
