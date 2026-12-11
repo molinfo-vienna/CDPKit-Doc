@@ -83,7 +83,7 @@ $(function() {
 </div><!--header-->
 <div class="contents">
 
-<p><a class="el" href="classCDPL_1_1Base_1_1DataWriter.html" title="Interface for writing data objects of a given type to an arbitrary data sink.">Base::DataWriter</a> front-end that automatically selects a concrete handler from <a class="el" href="classCDPL_1_1Base_1_1DataIOManager.html" title="Singleton class that serves as a global registry for Base::DataInputHandler and Base::DataOutputHandl...">Base::DataIOManager</a> based on the output file name or an explicitly supplied format identifier.  
+<p><a class="el" href="classCDPL_1_1Base_1_1DataWriter.html" title="Interface for writing data objects of a given type to an arbitrary data sink.">Base::DataWriter</a> implementation that auto-dispatches to a format-specific writer registered with <a class="el" href="classCDPL_1_1Base_1_1DataIOManager.html" title="Singleton class that serves as a global registry for Base::DataInputHandler and Base::DataOutputHandl...">Base::DataIOManager</a>.  
  <a href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#details">More...</a></p>
 
 <p><code>#include &lt;<a class="el" href="MultiFormatDataWriter_8hpp_source.html">MultiFormatDataWriter.hpp</a>&gt;</code></p>
@@ -132,26 +132,26 @@ Public Types</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a888c4bcba94de89951394b440427dd44"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#a888c4bcba94de89951394b440427dd44">MultiFormatDataWriter</a> (const std::string &amp;file_name, std::ios_base::openmode mode=std::ios_base::in|std::ios_base::out|std::ios_base::trunc|std::ios_base::binary)</td></tr>
-<tr class="memdesc:a888c4bcba94de89951394b440427dd44"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a <code>MultiFormatDataWriter</code> that opens <em>file_name</em> and deduces the output format from its name.  <a href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#a888c4bcba94de89951394b440427dd44">More...</a><br /></td></tr>
+<tr class="memdesc:a888c4bcba94de89951394b440427dd44"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a <code>MultiFormatDataWriter</code> instance for the file <em>file_name</em> deducing the output format from its name.  <a href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#a888c4bcba94de89951394b440427dd44">More...</a><br /></td></tr>
 <tr class="separator:a888c4bcba94de89951394b440427dd44"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5774b2d085a5556faa2ef6baabe0a4d3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#a5774b2d085a5556faa2ef6baabe0a4d3">MultiFormatDataWriter</a> (const std::string &amp;file_name, const std::string &amp;fmt_str, std::ios_base::openmode mode=std::ios_base::in|std::ios_base::out|std::ios_base::trunc|std::ios_base::binary)</td></tr>
-<tr class="memdesc:a5774b2d085a5556faa2ef6baabe0a4d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a <code>MultiFormatDataWriter</code> that opens <em>file_name</em> and uses the output handler matching the file-extension/format name <em>fmt_str</em>.  <a href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#a5774b2d085a5556faa2ef6baabe0a4d3">More...</a><br /></td></tr>
+<tr class="memdesc:a5774b2d085a5556faa2ef6baabe0a4d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a <code>MultiFormatDataWriter</code> instance for the file <em>file_name</em> using the format identified by the string <em>fmt_str</em>.  <a href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#a5774b2d085a5556faa2ef6baabe0a4d3">More...</a><br /></td></tr>
 <tr class="separator:a5774b2d085a5556faa2ef6baabe0a4d3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0e42f5a8635aef361ca081b8022c0dd7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#a0e42f5a8635aef361ca081b8022c0dd7">MultiFormatDataWriter</a> (const std::string &amp;file_name, const <a class="el" href="classCDPL_1_1Base_1_1DataFormat.html">Base::DataFormat</a> &amp;fmt, std::ios_base::openmode mode=std::ios_base::in|std::ios_base::out|std::ios_base::trunc|std::ios_base::binary)</td></tr>
-<tr class="memdesc:a0e42f5a8635aef361ca081b8022c0dd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a <code>MultiFormatDataWriter</code> that opens <em>file_name</em> and uses the output handler matching the <a class="el" href="classCDPL_1_1Base_1_1DataFormat.html" title="Provides meta-information about a particular data storage format.">Base::DataFormat</a> <em>fmt</em>.  <a href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#a0e42f5a8635aef361ca081b8022c0dd7">More...</a><br /></td></tr>
+<tr class="memdesc:a0e42f5a8635aef361ca081b8022c0dd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a <code>MultiFormatDataWriter</code> instance for the file <em>file_name</em> using the format described by <em>fmt</em>.  <a href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#a0e42f5a8635aef361ca081b8022c0dd7">More...</a><br /></td></tr>
 <tr class="separator:a0e42f5a8635aef361ca081b8022c0dd7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a72729740d3a0ea3e4bcd0aa785525411"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#a72729740d3a0ea3e4bcd0aa785525411">MultiFormatDataWriter</a> (std::iostream &amp;ios, const std::string &amp;fmt_str)</td></tr>
-<tr class="memdesc:a72729740d3a0ea3e4bcd0aa785525411"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a <code>MultiFormatDataWriter</code> that wraps <em>ios</em> and uses the output handler matching the file-extension/format name <em>fmt_str</em>.  <a href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#a72729740d3a0ea3e4bcd0aa785525411">More...</a><br /></td></tr>
+<tr class="memdesc:a72729740d3a0ea3e4bcd0aa785525411"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a <code>MultiFormatDataWriter</code> instance that wraps <em>ios</em> using the format identified by the string <em>fmt_str</em>.  <a href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#a72729740d3a0ea3e4bcd0aa785525411">More...</a><br /></td></tr>
 <tr class="separator:a72729740d3a0ea3e4bcd0aa785525411"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae5c3f9c293753d6904739cb8d613aa29"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#ae5c3f9c293753d6904739cb8d613aa29">MultiFormatDataWriter</a> (std::iostream &amp;ios, const <a class="el" href="classCDPL_1_1Base_1_1DataFormat.html">Base::DataFormat</a> &amp;fmt)</td></tr>
-<tr class="memdesc:ae5c3f9c293753d6904739cb8d613aa29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a <code>MultiFormatDataWriter</code> that wraps <em>ios</em> and uses the output handler matching the <a class="el" href="classCDPL_1_1Base_1_1DataFormat.html" title="Provides meta-information about a particular data storage format.">Base::DataFormat</a> <em>fmt</em>.  <a href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#ae5c3f9c293753d6904739cb8d613aa29">More...</a><br /></td></tr>
+<tr class="memdesc:ae5c3f9c293753d6904739cb8d613aa29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs a <code>MultiFormatDataWriter</code> instance that wraps <em>ios</em> using the format described by <em>fmt</em>.  <a href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#ae5c3f9c293753d6904739cb8d613aa29">More...</a><br /></td></tr>
 <tr class="separator:ae5c3f9c293753d6904739cb8d613aa29"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a234d399e8bf0fff80e473bee0e86a958"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#a234d399e8bf0fff80e473bee0e86a958">MultiFormatDataWriter</a> (const <a class="el" href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html">MultiFormatDataWriter</a> &amp;)=delete</td></tr>
 <tr class="separator:a234d399e8bf0fff80e473bee0e86a958"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0e46823e860192d75e3d889b33f8e8e0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html">MultiFormatDataWriter</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#a0e46823e860192d75e3d889b33f8e8e0">operator=</a> (const <a class="el" href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html">MultiFormatDataWriter</a> &amp;)=delete</td></tr>
 <tr class="separator:a0e46823e860192d75e3d889b33f8e8e0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aba13ea66e104a4816c54d390e95d5510"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classCDPL_1_1Base_1_1DataFormat.html">Base::DataFormat</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#aba13ea66e104a4816c54d390e95d5510">getDataFormat</a> () const</td></tr>
-<tr class="memdesc:aba13ea66e104a4816c54d390e95d5510"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the data format actually used by the wrapped output handler.  <a href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#aba13ea66e104a4816c54d390e95d5510">More...</a><br /></td></tr>
+<tr class="memdesc:aba13ea66e104a4816c54d390e95d5510"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the output data format descriptor.  <a href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#aba13ea66e104a4816c54d390e95d5510">More...</a><br /></td></tr>
 <tr class="separator:aba13ea66e104a4816c54d390e95d5510"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a36cd43f8358156a2a06b35c0b0aa52a7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html">MultiFormatDataWriter</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#a36cd43f8358156a2a06b35c0b0aa52a7">write</a> (const <a class="el" href="classCDPL_1_1Base_1_1DataWriter.html#a8e95bfc74f86c11207ed5f8dd3fb5f69">DataType</a> &amp;obj)</td></tr>
 <tr class="memdesc:a36cd43f8358156a2a06b35c0b0aa52a7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Writes <em>obj</em> via the wrapped writer.  <a href="classCDPL_1_1Util_1_1MultiFormatDataWriter.html#a36cd43f8358156a2a06b35c0b0aa52a7">More...</a><br /></td></tr>
@@ -289,7 +289,8 @@ Additional Inherited Members</h2></td></tr>
 <div class="textblock"><h3>template&lt;typename DataType&gt;<br />
 class CDPL::Util::MultiFormatDataWriter&lt; DataType &gt;</h3>
 
-<p><a class="el" href="classCDPL_1_1Base_1_1DataWriter.html" title="Interface for writing data objects of a given type to an arbitrary data sink.">Base::DataWriter</a> front-end that automatically selects a concrete handler from <a class="el" href="classCDPL_1_1Base_1_1DataIOManager.html" title="Singleton class that serves as a global registry for Base::DataInputHandler and Base::DataOutputHandl...">Base::DataIOManager</a> based on the output file name or an explicitly supplied format identifier. </p>
+<p><a class="el" href="classCDPL_1_1Base_1_1DataWriter.html" title="Interface for writing data objects of a given type to an arbitrary data sink.">Base::DataWriter</a> implementation that auto-dispatches to a format-specific writer registered with <a class="el" href="classCDPL_1_1Base_1_1DataIOManager.html" title="Singleton class that serves as a global registry for Base::DataInputHandler and Base::DataOutputHandl...">Base::DataIOManager</a>. </p>
+<p>The format is detected from the file extension or explicitly provided as a string or <a class="el" href="classCDPL_1_1Base_1_1DataFormat.html" title="Provides meta-information about a particular data storage format.">Base::DataFormat</a> instance. The writer exposes the standard <a class="el" href="classCDPL_1_1Base_1_1DataWriter.html" title="Interface for writing data objects of a given type to an arbitrary data sink.">Base::DataWriter</a> interface and forwards all operations to the underlying format-specific writer instance</p>
 <dl class="tparams"><dt>Template Parameters</dt><dd>
   <table class="tparams">
     <tr><td class="paramname">DataType</td><td>The data type to write. </td></tr>
@@ -344,10 +345,10 @@ template&lt;typename DataType &gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Constructs a <code>MultiFormatDataWriter</code> that opens <em>file_name</em> and deduces the output format from its name. </p>
+<p>Constructs a <code>MultiFormatDataWriter</code> instance for the file <em>file_name</em> deducing the output format from its name. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">file_name</td><td>The output-file name. </td></tr>
+    <tr><td class="paramname">file_name</td><td>The output file path. </td></tr>
     <tr><td class="paramname">mode</td><td>The open mode of the underlying file stream. </td></tr>
   </table>
   </dd>
@@ -395,11 +396,11 @@ template&lt;typename DataType &gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Constructs a <code>MultiFormatDataWriter</code> that opens <em>file_name</em> and uses the output handler matching the file-extension/format name <em>fmt_str</em>. </p>
+<p>Constructs a <code>MultiFormatDataWriter</code> instance for the file <em>file_name</em> using the format identified by the string <em>fmt_str</em>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">file_name</td><td>The output-file name. </td></tr>
-    <tr><td class="paramname">fmt_str</td><td>A file-extension or format name resolvable via <a class="el" href="classCDPL_1_1Base_1_1DataIOManager.html" title="Singleton class that serves as a global registry for Base::DataInputHandler and Base::DataOutputHandl...">Base::DataIOManager</a>. </td></tr>
+    <tr><td class="paramname">file_name</td><td>The output file path. </td></tr>
+    <tr><td class="paramname">fmt_str</td><td>The format identifier (e.g. the file extension associated with the format). </td></tr>
     <tr><td class="paramname">mode</td><td>The open mode of the underlying file stream. </td></tr>
   </table>
   </dd>
@@ -447,11 +448,11 @@ template&lt;typename DataType &gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Constructs a <code>MultiFormatDataWriter</code> that opens <em>file_name</em> and uses the output handler matching the <a class="el" href="classCDPL_1_1Base_1_1DataFormat.html" title="Provides meta-information about a particular data storage format.">Base::DataFormat</a> <em>fmt</em>. </p>
+<p>Constructs a <code>MultiFormatDataWriter</code> instance for the file <em>file_name</em> using the format described by <em>fmt</em>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">file_name</td><td>The output-file name. </td></tr>
-    <tr><td class="paramname">fmt</td><td>The output format identifier. </td></tr>
+    <tr><td class="paramname">file_name</td><td>The output file path. </td></tr>
+    <tr><td class="paramname">fmt</td><td>The <a class="el" href="classCDPL_1_1Base_1_1DataFormat.html" title="Provides meta-information about a particular data storage format.">Base::DataFormat</a> instance describing the format. </td></tr>
     <tr><td class="paramname">mode</td><td>The open mode of the underlying file stream. </td></tr>
   </table>
   </dd>
@@ -493,11 +494,11 @@ template&lt;typename DataType &gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Constructs a <code>MultiFormatDataWriter</code> that wraps <em>ios</em> and uses the output handler matching the file-extension/format name <em>fmt_str</em>. </p>
+<p>Constructs a <code>MultiFormatDataWriter</code> instance that wraps <em>ios</em> using the format identified by the string <em>fmt_str</em>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">ios</td><td>The output stream to wrap. </td></tr>
-    <tr><td class="paramname">fmt_str</td><td>A file-extension or format name resolvable via <a class="el" href="classCDPL_1_1Base_1_1DataIOManager.html" title="Singleton class that serves as a global registry for Base::DataInputHandler and Base::DataOutputHandl...">Base::DataIOManager</a>. </td></tr>
+    <tr><td class="paramname">fmt_str</td><td>The format identifier (e.g. the file extension associated with the format). </td></tr>
   </table>
   </dd>
 </dl>
@@ -538,11 +539,11 @@ template&lt;typename DataType &gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Constructs a <code>MultiFormatDataWriter</code> that wraps <em>ios</em> and uses the output handler matching the <a class="el" href="classCDPL_1_1Base_1_1DataFormat.html" title="Provides meta-information about a particular data storage format.">Base::DataFormat</a> <em>fmt</em>. </p>
+<p>Constructs a <code>MultiFormatDataWriter</code> instance that wraps <em>ios</em> using the format described by <em>fmt</em>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">ios</td><td>The output stream to wrap. </td></tr>
-    <tr><td class="paramname">fmt</td><td>The output format identifier. </td></tr>
+    <tr><td class="paramname">fmt</td><td>The <a class="el" href="classCDPL_1_1Base_1_1DataFormat.html" title="Provides meta-information about a particular data storage format.">Base::DataFormat</a> instance describing the format. </td></tr>
   </table>
   </dd>
 </dl>
@@ -626,8 +627,8 @@ template&lt;typename DataType &gt; </div>
       </table>
 </div><div class="memdoc">
 
-<p>Returns the data format actually used by the wrapped output handler. </p>
-<dl class="section return"><dt>Returns</dt><dd>A <code>const</code> reference to the resolved <a class="el" href="classCDPL_1_1Base_1_1DataFormat.html" title="Provides meta-information about a particular data storage format.">Base::DataFormat</a>. </dd></dl>
+<p>Returns the output data format descriptor. </p>
+<dl class="section return"><dt>Returns</dt><dd>The data format descriptor. </dd></dl>
 
 </div>
 </div>
