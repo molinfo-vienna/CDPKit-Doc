@@ -253,8 +253,8 @@ Properties</h2></td></tr>
 <div class="textblock"><p>Interface for reading data objects of type <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraph.html" title="Abstract base class for data structures that represent chemical structures as molecular graphs.">Chem.MolecularGraph</a> from an arbitrary data source. </p>
 <p><code><a class="el" href="classCDPL_1_1Chem_1_1MolecularGraphReaderBase.html" title="Interface for reading data objects of type Chem.MolecularGraph from an arbitrary data source.">MolecularGraphReaderBase</a></code> is the common interface of classes which read objects of type <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraph.html" title="Abstract base class for data structures that represent chemical structures as molecular graphs.">Chem.MolecularGraph</a> from some data source (e.g. a file) that provides the data encoded in a particular storage format.</p>
 <p>From the <code><a class="el" href="classCDPL_1_1Chem_1_1MolecularGraphReaderBase.html" title="Interface for reading data objects of type Chem.MolecularGraph from an arbitrary data source.">MolecularGraphReaderBase</a></code> interface point of view, the data source is organized as an array of logical data records. Each record is addressed by a zero-based sequential record index and contains the data for exactly <em>one</em> data object. The total number of available data records (which is equal to the maximum record index plus <em>1</em>) can be queried by the method <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraphReaderBase.html#afcda23bd6dd264b9abc4dd0ff148f184" title="Returns the total number of available data records.">getNumRecords()</a>.</p>
-<p>Similar to low-level file I/O, data records may either be read in a sequential or in a random access manner. For sequential access the method read(mol: MolecularGraph) is provided which will read the data record at the 'current' record index (similar to a file reference). The current record index is accessible by the method <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraphReaderBase.html#a0d1b7adb0b5115744395b55ad3288c5c" title="Returns the index of the current data record.">getRecordIndex()</a> and can be modified using the method <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraphReaderBase.html#a4f5b96def44548d9c059bbd4ac1d7eb2" title="Sets the index of the current data record to idx.">setRecordIndex()</a> (similar to a seek operation).</p>
-<p>For reading data records in a random access manner, the method read(std::size_t idx, mol: MolecularGraph) is available. In contrast to the former <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraphReaderBase.html#ad8a53f84bc029d131b36e8b82515d7ef" title="Reads the data record at the current record index and stores the read data in molgraph.">read()</a> method, this method expects the index of the record to read as the first argument.</p>
+<p>Similar to low-level file I/O, data records may either be read in a sequential or in a random access manner. For sequential access the method <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraphReaderBase.html#ad8a53f84bc029d131b36e8b82515d7ef" title="Reads the data record at the current record index and stores the read data in molgraph.">read()</a> is provided which will read the data record at the 'current' record index (similar to a file reference). The current record index is accessible by the method <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraphReaderBase.html#a0d1b7adb0b5115744395b55ad3288c5c" title="Returns the index of the current data record.">getRecordIndex()</a> and can be modified using the method <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraphReaderBase.html#a4f5b96def44548d9c059bbd4ac1d7eb2" title="Sets the index of the current data record to idx.">setRecordIndex()</a> (similar to a seek operation).</p>
+<p>For reading data records in a random access manner a special <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraphReaderBase.html#ad8a53f84bc029d131b36e8b82515d7ef" title="Reads the data record at the current record index and stores the read data in molgraph.">read()</a> method version is provided that expects the index of the record to read as the first argument.</p>
 <p>If a <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraphReaderBase.html#ad8a53f84bc029d131b36e8b82515d7ef" title="Reads the data record at the current record index and stores the read data in molgraph.">read()</a> (or <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraphReaderBase.html#a38f698fe6bf7496b3c11653383d17660" title="Skips the data record at the current record index.">skip()</a>) operation was successful, the current record index is updated to point to the record immediately following the just read (or skipped) data record. If an operation fails, the reader instance is set into an error state that can be queried by the special methods <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraphReaderBase.html#a91450f2c5e3ebfc6bbdb1c8f062e0c43" title="Returns a boolean indicating the error state of the reader.">__bool__()</a> and <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraphReaderBase.html#a4c9dd40dbfe1ec9b6798a4fe099c037b" title="Returns a boolean indicating the error state of the reader.">__nonzero__()</a>. Additionally, a <code><a class="el" href="classCDPL_1_1Chem_1_1MolecularGraphReaderBase.html" title="Interface for reading data objects of type Chem.MolecularGraph from an arbitrary data source.">MolecularGraphReaderBase</a></code> implementation may decide to throw an exception of type <a class="el" href="classCDPL_1_1Base_1_1IOError.html" title="Thrown to indicate that an I/O operation has failed because of physical (e.g. broken pipe) or logical...">Base.IOError</a> to report the error condition. </p>
 </div><h2 class="groupheader">Member Function Documentation</h2>
 <a id="ad8a53f84bc029d131b36e8b82515d7ef"></a>
@@ -284,7 +284,7 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reads the data record at the current record index and stores the read data in <em>molgraph</em>. </p>
-<p>If the read operation was successful, the record index is incremented by <em>1</em>.</p>
+<p>If the read operation was successful the record index is incremented by <em>1</em>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">molgraph</td><td>The <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraph.html" title="Abstract base class for data structures that represent chemical structures as molecular graphs.">MolecularGraph</a> object storing the read data. </td></tr>
@@ -335,7 +335,7 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Reads the data record at index <em>idx</em> and stores the read data in <em>molgraph</em>. </p>
-<p>If the read operation was successful, the record index is set to <em>idx + 1</em>.</p>
+<p>If the read operation was successful the record index is set to <em>idx + 1</em>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">idx</td><td>The zero-based index of the data record to read. </td></tr>
@@ -370,7 +370,7 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Skips the data record at the current record index. </p>
-<p>If the operation was successful, the record index is incremented by <em>1</em>.</p>
+<p>If the operation was successful the record index is incremented by <em>1</em>.</p>
 <dl class="section return"><dt>Returns</dt><dd><em>self</em>.</dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
@@ -526,7 +526,7 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Returns a boolean indicating the error state of the reader. </p>
-<p>This special method allows to write expressions like: </p><div class="fragment"><div class="line"><span class="keywordflow">if</span> <span class="keywordflow">not</span> reader: ... </div>
+<p>This special method allows to write expressions like: </p><div class="fragment"><div class="line"><span class="keywordflow">if</span> reader: ... </div>
 <div class="line"><span class="keywordflow">if</span> reader.read(...): ...</div>
 </div><!-- fragment --><dl class="section return"><dt>Returns</dt><dd><code>True</code> if the reader is in a good state, and <code>False</code> otherwise. </dd></dl>
 
