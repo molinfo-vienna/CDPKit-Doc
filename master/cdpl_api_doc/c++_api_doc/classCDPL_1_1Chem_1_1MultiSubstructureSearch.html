@@ -127,7 +127,7 @@ Public Member Functions</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Evaluates a boolean expression over multiple substructure queries against a target molecular graph. </p>
-<p>Substructure query molecular graphs are added via <a class="el" href="classCDPL_1_1Chem_1_1MultiSubstructureSearch.html#a1cde4ed83dda615213a4680c46cda331" title="Appends a substructure query to the internal substructure list.">addSubstructure()</a> and referenced in the boolean expression by their 1-based insertion order (e.g. <code>"1 AND (2 OR NOT 3)"</code>). The expression is parsed by <a class="el" href="classCDPL_1_1Chem_1_1MultiSubstructureSearch.html#ab084c7f056b1279357be32fb2f41d46a" title="Compiles the boolean substructure expression qry_expr.">setup()</a> and subsequently evaluated for each target molecular graph passed to <a class="el" href="classCDPL_1_1Chem_1_1MultiSubstructureSearch.html#acc87ad84100c9a7d5ca6c055b663ff07" title="Evaluates the configured boolean substructure expression against the target molecular graph molgraph.">matches()</a>.</p>
+<p>Substructure query molecular graphs are added via <a class="el" href="classCDPL_1_1Chem_1_1MultiSubstructureSearch.html#a1cde4ed83dda615213a4680c46cda331" title="Appends a substructure query to the internal substructure list.">addSubstructure()</a> and referenced in the boolean expression by their one-based insertion order (e.g. <code>"1 AND (2 OR NOT 3)"</code>). The expression is parsed by <a class="el" href="classCDPL_1_1Chem_1_1MultiSubstructureSearch.html#ab084c7f056b1279357be32fb2f41d46a" title="Compiles the boolean substructure expression qry_expr.">setup()</a> and subsequently evaluated for each target molecular graph passed to <a class="el" href="classCDPL_1_1Chem_1_1MultiSubstructureSearch.html#acc87ad84100c9a7d5ca6c055b663ff07" title="Evaluates the configured boolean substructure expression against the target molecular graph molgraph.">matches()</a>. A dry run that is just testing whether an expression is valid can be carried out using the method <a class="el" href="classCDPL_1_1Chem_1_1MultiSubstructureSearch.html#aec30bc43314fbacbf316ccacea37a534" title="Validates the syntax of qry_expr without compiling it for evaluation.">validate()</a>.</p>
 <dl class="section since"><dt>Since</dt><dd>1.2 </dd></dl>
 </div><h2 class="groupheader">Member Typedef Documentation</h2>
 <a id="ab89e3cf5e421c989b1babcc786637688"></a>
@@ -349,7 +349,7 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Compiles the boolean substructure expression <em>qry_expr</em>. </p>
-<p>Substructure identifiers in the expression are 1-based and refer to the order in which queries were added via <a class="el" href="classCDPL_1_1Chem_1_1MultiSubstructureSearch.html#a1cde4ed83dda615213a4680c46cda331" title="Appends a substructure query to the internal substructure list.">addSubstructure()</a>. Supported operators are <code>AND</code>, <code>OR</code>, <code>XOR</code> and <code>NOT</code>.</p>
+<p>Substructure identifiers in the expression are one-based and refer to the order in which queries were added via <a class="el" href="classCDPL_1_1Chem_1_1MultiSubstructureSearch.html#a1cde4ed83dda615213a4680c46cda331" title="Appends a substructure query to the internal substructure list.">addSubstructure()</a>. Supported operators are <code>AND</code>, <code>OR</code>, <code>XOR</code> and <code>NOT</code>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">qry_expr</td><td>The boolean expression to compile (an empty string clears the compiled expression). </td></tr>
@@ -389,7 +389,7 @@ Public Member Functions</h2></td></tr>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">qry_expr</td><td>The expression to validate. </td></tr>
-    <tr><td class="paramname">max_substr_id</td><td>Largest accepted substructure identifier. Expressions referencing larger identifiers are rejected. </td></tr>
+    <tr><td class="paramname">max_substr_id</td><td>Largest accepted substructure identifier (expressions with larger identifiers values are rejected). </td></tr>
   </table>
   </dd>
 </dl>
