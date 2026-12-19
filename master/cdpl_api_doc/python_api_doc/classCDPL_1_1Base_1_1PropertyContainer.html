@@ -418,15 +418,15 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Returns the value of the property specified by <em>key</em>. </p>
-<p>If an entry for the specified property exists, the stored value will be returned. Otherwise an empty <a class="el" href="classCDPL_1_1Base_1_1Any.html" title="Safe, type checked container for arbitrary data of variable type.">Base.Any</a> instance gets returned if <em>_throw</em> is <code>False</code>, and a <a class="el" href="classCDPL_1_1Base_1_1ItemNotFound.html" title="Thrown to indicate that some requested data item could not be found.">Base.ItemNotFound</a> exception will be thrown if <em>_throw</em> is <code>True</code>.</p>
+<p>If an entry for the specified property exists, the stored value will be returned. Otherwise <code>None</code> gets returned if <em>_throw</em> is <code>False</code>, and a <a class="el" href="classCDPL_1_1Base_1_1ItemNotFound.html" title="Thrown to indicate that some requested data item could not be found.">Base.ItemNotFound</a> exception will be thrown if <em>_throw</em> is <code>True</code>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">key</td><td>The key of the property value to return. </td></tr>
-    <tr><td class="paramname">throw_</td><td>Specifies whether to throw a <a class="el" href="classCDPL_1_1Base_1_1ItemNotFound.html" title="Thrown to indicate that some requested data item could not be found.">Base.ItemNotFound</a> exception or to return an empty <a class="el" href="classCDPL_1_1Base_1_1Any.html" title="Safe, type checked container for arbitrary data of variable type.">Base.Any</a> instance if the requested property value does not exist.</td></tr>
+    <tr><td class="paramname">throw_</td><td>Specifies whether to throw a <a class="el" href="classCDPL_1_1Base_1_1ItemNotFound.html" title="Thrown to indicate that some requested data item could not be found.">Base.ItemNotFound</a> exception or to return <code>None</code> if the requested property value does not exist.</td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>The stored property value or and empty <a class="el" href="classCDPL_1_1Base_1_1Any.html" title="Safe, type checked container for arbitrary data of variable type.">Base.Any</a> instance.</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>The stored property value or <code>None</code>.</dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname"><a class="el" href="classCDPL_1_1Base_1_1ItemNotFound.html" title="Thrown to indicate that some requested data item could not be found.">Base.ItemNotFound</a></td><td>if an entry for the requested property value does not exist and <em>throw_</em> is <code>True</code>. </td></tr>

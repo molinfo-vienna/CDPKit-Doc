@@ -173,7 +173,7 @@ None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="clas
 <tr class="memdesc:aae8e81a2b789529b5412eb08247883a2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes the entry for the control-parameter specified by <em>key</em>.  <a href="classCDPL_1_1Base_1_1ControlParameterContainer.html#aae8e81a2b789529b5412eb08247883a2">More...</a><br /></td></tr>
 <tr class="separator:aae8e81a2b789529b5412eb08247883a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae2e02478ba40e995120d1b2356ef1ff8"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Base_1_1ControlParameterContainer.html#ae2e02478ba40e995120d1b2356ef1ff8">__contains__</a> (<a class="el" href="classCDPL_1_1Base_1_1LookupKey.html">LookupKey</a> key)</td></tr>
-<tr class="memdesc:ae2e02478ba40e995120d1b2356ef1ff8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tells whether or not a value has been assigned to the control-parameter specified by <em>key</em>.  <a href="classCDPL_1_1Base_1_1ControlParameterContainer.html#ae2e02478ba40e995120d1b2356ef1ff8">More...</a><br /></td></tr>
+<tr class="memdesc:ae2e02478ba40e995120d1b2356ef1ff8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tells whether or not a value has been assigned to the control-parameter specified by <em>key</em> in this container or its parent (if any).  <a href="classCDPL_1_1Base_1_1ControlParameterContainer.html#ae2e02478ba40e995120d1b2356ef1ff8">More...</a><br /></td></tr>
 <tr class="separator:ae2e02478ba40e995120d1b2356ef1ff8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6470a13494e64a90cda9011b2351d6eb"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Base_1_1ControlParameterContainer.html#a6470a13494e64a90cda9011b2351d6eb">__len__</a> ()</td></tr>
 <tr class="memdesc:a6470a13494e64a90cda9011b2351d6eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the number of container entries.  <a href="classCDPL_1_1Base_1_1ControlParameterContainer.html#a6470a13494e64a90cda9011b2351d6eb">More...</a><br /></td></tr>
@@ -318,7 +318,7 @@ Properties</h2></td></tr>
 
 <p>Returns the value of the control-parameter specified by <em>key</em>. </p>
 <p>If the container contains an entry for the specified control-parameter, the stored value will be returned. If an entry for the control-parameter does not exist, the result depends on the arguments <em>throw_</em> and <em>local</em>.</p>
-<p>If a parent container has been set and the argument <em>local</em> is <code>False</code>, the request is forwarded to the parent (which may also forward the request). Otherwise an empty <a class="el" href="classCDPL_1_1Base_1_1Any.html" title="Safe, type checked container for arbitrary data of variable type.">Base.Any</a> instance is returned if <em>_throw</em> is <code>False</code>, and a <a class="el" href="classCDPL_1_1Base_1_1ItemNotFound.html" title="Thrown to indicate that some requested data item could not be found.">Base.ItemNotFound</a> exception will be thrown if <em>_throw</em> is <code>True</code>.</p>
+<p>If a parent container has been set and the argument <em>local</em> is <code>False</code>, the request is forwarded to the parent (which may also forward the request). Otherwise <code>None</code> is returned if <em>_throw</em> is <code>False</code>, and a <a class="el" href="classCDPL_1_1Base_1_1ItemNotFound.html" title="Thrown to indicate that some requested data item could not be found.">Base.ItemNotFound</a> exception will be thrown if <em>_throw</em> is <code>True</code>.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">key</td><td>The key of the control-parameter value to return. </td></tr>
@@ -327,7 +327,7 @@ Properties</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>The stored control-parameter value or an empty <a class="el" href="classCDPL_1_1Base_1_1Any.html" title="Safe, type checked container for arbitrary data of variable type.">Base.Any</a> instance.</dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>The stored control-parameter value or <code>None</code>.</dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname"><a class="el" href="classCDPL_1_1Base_1_1ItemNotFound.html" title="Thrown to indicate that some requested data item could not be found.">Base.ItemNotFound</a></td><td>if an entry for the requested control-parameter value does not exist and <em>_throw</em> is <code>True</code>. </td></tr>
@@ -826,7 +826,7 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Returns the value of the control-parameter specified by <em>key</em>. </p>
-<p>If the container contains an entry for the specified control-parameter, the stored value will be returned. Otherwise a <a class="el" href="classCDPL_1_1Base_1_1ItemNotFound.html" title="Thrown to indicate that some requested data item could not be found.">Base.ItemNotFound</a> exception will be thrown.</p>
+<p>If the container or its parent (if any) contains an entry for the specified control-parameter, the stored value will be returned. Otherwise a <a class="el" href="classCDPL_1_1Base_1_1ItemNotFound.html" title="Thrown to indicate that some requested data item could not be found.">Base.ItemNotFound</a> exception will be thrown.</p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">key</td><td>The key of the control-parameter value to return.</td></tr>
@@ -870,7 +870,7 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Sets the value of the control-parameter specified by <em>key</em> to <em>val</em>. </p>
-<p>If <em>val</em> is of type <a class="el" href="classCDPL_1_1Base_1_1Any.html" title="Safe, type checked container for arbitrary data of variable type.">Base.Any</a> and empty, i.e. the method Base.Any.isEmpty() returns <code>True</code>, and a control-parameter entry for <em>key</em> exists, the entry gets erased (equivalent to <a class="el" href="classCDPL_1_1Base_1_1ControlParameterContainer.html#ac88161beedd5723959ee0c2b24936eb8" title="Removes the entry for the control-parameter specified by key.">removeParameter()</a> with <em>key</em> as argument). Otherwise the control-parameter is assigned the specified value and any callback functions registered by <a class="el" href="classCDPL_1_1Base_1_1ControlParameterContainer.html#a18609f39cfa56248ac4191a1a24740cc" title="Registers a callback target function that gets invoked when the value of a control-parameter has chan...">registerParameterChangedCallback()</a> will be invoked with <em>key</em> and <em>val</em> provided as arguments. Callbacks of affected direct and indirect children which do not have an entry for the specified control-parameter also get invoked. <br  />
+<p>If <em>val</em> is <code>None</code>, and a control-parameter entry for <em>key</em> exists, the entry gets erased (equivalent to <a class="el" href="classCDPL_1_1Base_1_1ControlParameterContainer.html#ac88161beedd5723959ee0c2b24936eb8" title="Removes the entry for the control-parameter specified by key.">removeParameter()</a> with <em>key</em> as argument). Otherwise the control-parameter is assigned the specified value and any callback functions registered by <a class="el" href="classCDPL_1_1Base_1_1ControlParameterContainer.html#a18609f39cfa56248ac4191a1a24740cc" title="Registers a callback target function that gets invoked when the value of a control-parameter has chan...">registerParameterChangedCallback()</a> will be invoked with <em>key</em> and <em>val</em> provided as arguments. Callbacks of affected direct and indirect children which do not have an entry for the specified control-parameter also get invoked. <br  />
 </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
@@ -927,7 +927,7 @@ Properties</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Tells whether or not a value has been assigned to the control-parameter specified by <em>key</em>. </p>
+<p>Tells whether or not a value has been assigned to the control-parameter specified by <em>key</em> in this container or its parent (if any). </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">key</td><td>The key of the control-parameter.</td></tr>
