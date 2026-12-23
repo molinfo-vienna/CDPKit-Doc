@@ -172,9 +172,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a16aca5fe0b968bf24c6d0b148cddf3e8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classCDPL_1_1Chem_1_1SubstructureEditor.html#abe56ac1add0c25a3f3b7fd717561a425">ConstPatternIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1SubstructureEditor.html#a16aca5fe0b968bf24c6d0b148cddf3e8">getExcludePatternsEnd</a> () const</td></tr>
 <tr class="memdesc:a16aca5fe0b968bf24c6d0b148cddf3e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a constant iterator pointing to the end of the stored exclude pattern <code>const</code> <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraph.html" title="Abstract base class for data structures that represent chemical structures as molecular graphs.">Chem::MolecularGraph</a> instances.  <a href="classCDPL_1_1Chem_1_1SubstructureEditor.html#a16aca5fe0b968bf24c6d0b148cddf3e8">More...</a><br /></td></tr>
 <tr class="separator:a16aca5fe0b968bf24c6d0b148cddf3e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a60c14d24de5d7e5fbab707be197e45c9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1SubstructureEditor.html#a60c14d24de5d7e5fbab707be197e45c9">setResultPattern</a> (const <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraph.html#a3665294513798bda9b0389054c808581">MolecularGraph::SharedPointer</a> &amp;pattern)</td></tr>
-<tr class="memdesc:a60c14d24de5d7e5fbab707be197e45c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the result pattern that defines how each matched search pattern instance will be rewritten.  <a href="classCDPL_1_1Chem_1_1SubstructureEditor.html#a60c14d24de5d7e5fbab707be197e45c9">More...</a><br /></td></tr>
-<tr class="separator:a60c14d24de5d7e5fbab707be197e45c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:acd35a06b408d60803a1d2bc7750b4eb0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1SubstructureEditor.html#acd35a06b408d60803a1d2bc7750b4eb0">setResultPattern</a> (const <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraph.html#a3665294513798bda9b0389054c808581">MolecularGraph::SharedPointer</a> &amp;molgraph)</td></tr>
+<tr class="memdesc:acd35a06b408d60803a1d2bc7750b4eb0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets the result pattern that defines how matching molecule substructures will be rewritten.  <a href="classCDPL_1_1Chem_1_1SubstructureEditor.html#acd35a06b408d60803a1d2bc7750b4eb0">More...</a><br /></td></tr>
+<tr class="separator:acd35a06b408d60803a1d2bc7750b4eb0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3c06961a82dc0306757b94ccc60f9e58"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraph.html#a3665294513798bda9b0389054c808581">MolecularGraph::SharedPointer</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1SubstructureEditor.html#a3c06961a82dc0306757b94ccc60f9e58">getResultPattern</a> () const</td></tr>
 <tr class="memdesc:a3c06961a82dc0306757b94ccc60f9e58"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the currently set result pattern.  <a href="classCDPL_1_1Chem_1_1SubstructureEditor.html#a3c06961a82dc0306757b94ccc60f9e58">More...</a><br /></td></tr>
 <tr class="separator:a3c06961a82dc0306757b94ccc60f9e58"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -194,6 +194,21 @@ Public Member Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>Pattern-driven editor that rewrites matched substructures of a molecule according to a given editing template. </p>
 <p>Search patterns supply the substructures the editor will look for. The (single) result pattern defines what each match is rewritten to and exclude patterns mark matches that must be skipped (a search match is discarded when its atoms/bonds form a subset of any exclude match). The editor iterates until no further matches can be transformed and returns the number of applied edits.</p>
+<p>In the substructure search pattern(s), any atoms to be edited and/or atoms connected by bonds to be modified must be labeled by a unique non-zero integer number (via function <a class="el" href="namespaceCDPL_1_1Chem.html#a87dfb56f85ae5c7d0a5d4e40fd7c9128" title="Sets the value of the Chem::AtomProperty::ATOM_MAPPING_ID property of the atom atom to id.">Chem::setAtomMappingID()</a>). These numeric identifiers are used to establish an unambiguous mapping between the atoms/bonds of the search pattern and the result pattern encoding the editing instructions.</p>
+<p>Editing result patterns have to be composed according to the following rules:</p><ul>
+<li>Atoms of the molecule matching labeled search pattern atoms are referenced by their numeric identifier (likewise specified via <a class="el" href="namespaceCDPL_1_1Chem.html#a87dfb56f85ae5c7d0a5d4e40fd7c9128" title="Sets the value of the Chem::AtomProperty::ATOM_MAPPING_ID property of the atom atom to id.">Chem::setAtomMappingID()</a>)</li>
+<li>A bond between two labeled atoms in the result pattern will be mapped to the bond of the molecule that matched the corresponding bond of the search pattern</li>
+<li>If such a bond of the molecule does not exist it will be created with the specified bond order, 2D stereo flag and configuration</li>
+<li>A molecule bond connecting two atoms that match labeled search pattern atoms which is not occurring in the result pattern will be left unchanged</li>
+<li>A molecule atom matching a labeled search pattern atom which is not occurring in the result pattern will be left unchanged</li>
+<li>A labeled atom in the result pattern with a numeric identifier that does not occur in the search pattern will be created with specified properties (name, type, symbol, form. charge, isotope, chirality, rad. type, rad. elec. count, ...)</li>
+<li>Any unlabeled atoms in the result pattern will be created with the specified properties (name, type, symbol, form. charge, isotope, chirality, rad. type, rad. elec. count, ...)</li>
+<li>Bonds to/between unlabeled result pattern atoms will be created with the specified bond order, 2D stereo flag and configuration</li>
+<li>For a mapped molecule atom only those properties (name, type, symbol, form. charge, isotope, chirality, rad. type, rad. elec. count, ...) that were specified for the corresponding result pattern atom will be modified</li>
+<li>For a mapped molecule bond only those properties (order, 2D stereo flag and configuration) that were specified for the corresponding result pattern bond will be modified</li>
+<li>If the value of the pattern atom type property (see <a class="el" href="namespaceCDPL_1_1Chem.html#aef53d12f252a98f3a90d3ebf36e2928c" title="Sets the value of the Chem::AtomProperty::TYPE property of the atom atom to type.">Chem::setType()</a>) is <em>0</em> then the mapped molecule atom including any incident bonds will be removed</li>
+<li>If the value of the pattern bond order property (see <a class="el" href="namespaceCDPL_1_1Chem.html#a008cf66ec89d843d5593dd345bc29520" title="Sets the value of the Chem::BondProperty::ORDER property of the bond bond to order.">Chem::setOrder()</a>) is <em>0</em> then the mapped molecule bond will be removed</li>
+</ul>
 <dl class="section since"><dt>Since</dt><dd>1.3.0 </dd></dl>
 </div><h2 class="groupheader">Member Typedef Documentation</h2>
 <a id="a9fc34ec6338536e7ffae7145f6352ce1"></a>
@@ -330,7 +345,7 @@ Public Member Functions</h2></td></tr>
 <p>Appends a new substructure search pattern to the current set of patterns. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">molgraph</td><td>A smart pointer to the molecular graph of the substructure search pattern to add. </td></tr>
+    <tr><td class="paramname">molgraph</td><td>The molecular graph of the substructure search pattern to add. </td></tr>
   </table>
   </dd>
 </dl>
@@ -380,7 +395,7 @@ Public Member Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A smart pointer to the molecular graph of the search pattern at index <em>idx</em>. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A shared pointer to the molecular graph of the search pattern at index <em>idx</em>. </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname"><a class="el" href="classCDPL_1_1Base_1_1IndexError.html" title="Thrown to indicate that an index is out of range.">Base::IndexError</a></td><td>if <em>idx</em> is not in the range [0, <a class="el" href="classCDPL_1_1Chem_1_1SubstructureEditor.html#acfb0dd9e22084ca3e1e9ffd3a18f330f" title="Returns the number of stored substructure search patterns.">getNumSearchPatterns()</a>). </td></tr>
@@ -572,7 +587,7 @@ Public Member Functions</h2></td></tr>
 <p>Appends a new substructure exclude pattern to the current set of patterns. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">molgraph</td><td>A smart pointer to the molecular graph of the substructure exclude pattern to add. </td></tr>
+    <tr><td class="paramname">molgraph</td><td>The molecular graph of the substructure exclude pattern to add. </td></tr>
   </table>
   </dd>
 </dl>
@@ -622,7 +637,7 @@ Public Member Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
-<dl class="section return"><dt>Returns</dt><dd>A smart pointer to the molecular graph of the exclude pattern at index <em>idx</em>. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A shared pointer to the molecular graph of the exclude pattern at index <em>idx</em>. </dd></dl>
 <dl class="exception"><dt>Exceptions</dt><dd>
   <table class="exception">
     <tr><td class="paramname"><a class="el" href="classCDPL_1_1Base_1_1IndexError.html" title="Thrown to indicate that an index is out of range.">Base::IndexError</a></td><td>if <em>idx</em> is not in the range [0, <a class="el" href="classCDPL_1_1Chem_1_1SubstructureEditor.html#af135d1a4315cf5dfaa02d9a6bde20b2a" title="Returns the number of stored substructure exclude patterns.">getNumExcludePatterns()</a>). </td></tr>
@@ -795,8 +810,8 @@ Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a60c14d24de5d7e5fbab707be197e45c9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a60c14d24de5d7e5fbab707be197e45c9">&#9670;&nbsp;</a></span>setResultPattern()</h2>
+<a id="acd35a06b408d60803a1d2bc7750b4eb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acd35a06b408d60803a1d2bc7750b4eb0">&#9670;&nbsp;</a></span>setResultPattern()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -805,16 +820,16 @@ Public Member Functions</h2></td></tr>
           <td class="memname">void CDPL::Chem::SubstructureEditor::setResultPattern </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraph.html#a3665294513798bda9b0389054c808581">MolecularGraph::SharedPointer</a> &amp;&#160;</td>
-          <td class="paramname"><em>pattern</em></td><td>)</td>
+          <td class="paramname"><em>molgraph</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>Sets the result pattern that defines how each matched search pattern instance will be rewritten. </p>
+<p>Sets the result pattern that defines how matching molecule substructures will be rewritten. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">pattern</td><td>A smart pointer to the molecular graph of the result pattern. </td></tr>
+    <tr><td class="paramname">molgraph</td><td>The molecular graph of the result pattern. </td></tr>
   </table>
   </dd>
 </dl>
@@ -837,7 +852,7 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Returns the currently set result pattern. </p>
-<dl class="section return"><dt>Returns</dt><dd>A smart pointer to the molecular graph of the currently set result pattern, or a null pointer if none has been set. </dd></dl>
+<dl class="section return"><dt>Returns</dt><dd>A shared pointer to the molecular graph of the currently set result pattern, or a null pointer if none has been set. </dd></dl>
 
 </div>
 </div>

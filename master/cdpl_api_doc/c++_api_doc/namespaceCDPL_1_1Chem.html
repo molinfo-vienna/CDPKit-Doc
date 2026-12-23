@@ -630,13 +630,13 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="classCDPL_1_1Chem_1_1TautomerizationRule.html" title="Abstract base class for tautomerization rule implementations employed by the Chem::TautomerGenerator ...">Chem::TautomerizationRule</a> implementation for the generation of sulfenic acid tautomers.  <a href="classCDPL_1_1Chem_1_1SulfenicAcidTautomerization.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1SurfaceAtomExtractor.html">SurfaceAtomExtractor</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Identifies the accessible surface atoms in a given set of atoms.  <a href="classCDPL_1_1Chem_1_1SurfaceAtomExtractor.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Identifies the accessible surface atoms in a given atom set.  <a href="classCDPL_1_1Chem_1_1SurfaceAtomExtractor.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1SymmetryClassCalculator.html">SymmetryClassCalculator</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Perceives the topological symmetry classes of the atoms in a molecular graph.  <a href="classCDPL_1_1Chem_1_1SymmetryClassCalculator.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1TautomerGenerator.html">TautomerGenerator</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enumerates the tautomers of a molecular graph by iteratively applying a configurable set of <a class="el" href="classCDPL_1_1Chem_1_1TautomerizationRule.html" title="Abstract base class for tautomerization rule implementations employed by the Chem::TautomerGenerator ...">Chem::TautomerizationRule</a> instances and reporting each accepted tautomer to a user-supplied callback.  <a href="classCDPL_1_1Chem_1_1TautomerGenerator.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enumerates the tautomers of a molecular graph by iteratively applying a configurable set of <a class="el" href="classCDPL_1_1Chem_1_1TautomerizationRule.html" title="Abstract base class for tautomerization rule implementations employed by the Chem::TautomerGenerator ...">Chem::TautomerizationRule</a> implementation instances.  <a href="classCDPL_1_1Chem_1_1TautomerGenerator.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCDPL_1_1Chem_1_1TautomerizationRule.html">TautomerizationRule</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Abstract base class for tautomerization rule implementations employed by the <a class="el" href="classCDPL_1_1Chem_1_1TautomerGenerator.html" title="Enumerates the tautomers of a molecular graph by iteratively applying a configurable set of Chem::Tau...">Chem::TautomerGenerator</a> class.  <a href="classCDPL_1_1Chem_1_1TautomerizationRule.html#details">More...</a><br /></td></tr>
@@ -1065,16 +1065,16 @@ Functions</h2></td></tr>
 <tr class="memdesc:aa44b9d0fd845600cb12ff0806cbdeccc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Sets bits in <em>mask</em> corresponding to atoms of <em>cntnr</em> whose atom type matches <em>type</em>.  <a href="namespaceCDPL_1_1Chem.html#aa44b9d0fd845600cb12ff0806cbdeccc">More...</a><br /></td></tr>
 <tr class="separator:aa44b9d0fd845600cb12ff0806cbdeccc"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa10d286d713662c69fa2b36606fe7f11"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Chem_2APIPrefix_8hpp.html#addd1f8801b15c51c9417a3eff3212ade">CDPL_CHEM_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceCDPL_1_1Chem.html#aa10d286d713662c69fa2b36606fe7f11">copyAtomsIf</a> (const <a class="el" href="classCDPL_1_1Chem_1_1AtomContainer.html">AtomContainer</a> &amp;cntnr, <a class="el" href="classCDPL_1_1Chem_1_1Molecule.html">Molecule</a> &amp;mol, const <a class="el" href="namespaceCDPL_1_1Chem.html#a1b729368df2d5e54bcaf02a2ffbf6b9b">AtomPredicate</a> &amp;pred, <a class="el" href="classbool.html">bool</a> append=false)</td></tr>
-<tr class="memdesc:aa10d286d713662c69fa2b36606fe7f11"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies every atom of <em>cntnr</em> that satisfies <em>pred</em> into the molecule <em>mol</em>.  <a href="namespaceCDPL_1_1Chem.html#aa10d286d713662c69fa2b36606fe7f11">More...</a><br /></td></tr>
+<tr class="memdesc:aa10d286d713662c69fa2b36606fe7f11"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies every atom of <em>cntnr</em> for which <em>pred</em> returns <code>true</code> into the molecule <em>mol</em>.  <a href="namespaceCDPL_1_1Chem.html#aa10d286d713662c69fa2b36606fe7f11">More...</a><br /></td></tr>
 <tr class="separator:aa10d286d713662c69fa2b36606fe7f11"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3d06bf6a41e3c8f4692dcdd5b1f6d0c0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Chem_2APIPrefix_8hpp.html#addd1f8801b15c51c9417a3eff3212ade">CDPL_CHEM_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceCDPL_1_1Chem.html#a3d06bf6a41e3c8f4692dcdd5b1f6d0c0">copyAtomsIf</a> (const <a class="el" href="classCDPL_1_1Chem_1_1AtomContainer.html">AtomContainer</a> &amp;cntnr, <a class="el" href="classCDPL_1_1Chem_1_1Fragment.html">Fragment</a> &amp;frag, const <a class="el" href="namespaceCDPL_1_1Chem.html#a1b729368df2d5e54bcaf02a2ffbf6b9b">AtomPredicate</a> &amp;pred, <a class="el" href="classbool.html">bool</a> append=false)</td></tr>
-<tr class="memdesc:a3d06bf6a41e3c8f4692dcdd5b1f6d0c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies every atom of <em>cntnr</em> that satisfies <em>pred</em> into the fragment <em>frag</em>.  <a href="namespaceCDPL_1_1Chem.html#a3d06bf6a41e3c8f4692dcdd5b1f6d0c0">More...</a><br /></td></tr>
+<tr class="memdesc:a3d06bf6a41e3c8f4692dcdd5b1f6d0c0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies every atom of <em>cntnr</em> for which <em>pred</em> returns <code>true</code> into the fragment <em>frag</em>.  <a href="namespaceCDPL_1_1Chem.html#a3d06bf6a41e3c8f4692dcdd5b1f6d0c0">More...</a><br /></td></tr>
 <tr class="separator:a3d06bf6a41e3c8f4692dcdd5b1f6d0c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3c2af7f61b439507c8bf0fcb74fb1a00"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Chem_2APIPrefix_8hpp.html#addd1f8801b15c51c9417a3eff3212ade">CDPL_CHEM_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceCDPL_1_1Chem.html#a3c2af7f61b439507c8bf0fcb74fb1a00">copyAtomsIfNot</a> (const <a class="el" href="classCDPL_1_1Chem_1_1AtomContainer.html">AtomContainer</a> &amp;cntnr, <a class="el" href="classCDPL_1_1Chem_1_1Molecule.html">Molecule</a> &amp;mol, const <a class="el" href="namespaceCDPL_1_1Chem.html#a1b729368df2d5e54bcaf02a2ffbf6b9b">AtomPredicate</a> &amp;pred, <a class="el" href="classbool.html">bool</a> append=false)</td></tr>
-<tr class="memdesc:a3c2af7f61b439507c8bf0fcb74fb1a00"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies every atom of <em>cntnr</em> that does <em>not</em> satisfy <em>pred</em> into the molecule <em>mol</em>.  <a href="namespaceCDPL_1_1Chem.html#a3c2af7f61b439507c8bf0fcb74fb1a00">More...</a><br /></td></tr>
+<tr class="memdesc:a3c2af7f61b439507c8bf0fcb74fb1a00"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies every atom of <em>cntnr</em> for which <em>pred</em> returns <code>false</code> into the molecule <em>mol</em>.  <a href="namespaceCDPL_1_1Chem.html#a3c2af7f61b439507c8bf0fcb74fb1a00">More...</a><br /></td></tr>
 <tr class="separator:a3c2af7f61b439507c8bf0fcb74fb1a00"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab26fc2c4b6009e3d3bb99522fb14db37"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Chem_2APIPrefix_8hpp.html#addd1f8801b15c51c9417a3eff3212ade">CDPL_CHEM_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceCDPL_1_1Chem.html#ab26fc2c4b6009e3d3bb99522fb14db37">copyAtomsIfNot</a> (const <a class="el" href="classCDPL_1_1Chem_1_1AtomContainer.html">AtomContainer</a> &amp;cntnr, <a class="el" href="classCDPL_1_1Chem_1_1Fragment.html">Fragment</a> &amp;frag, const <a class="el" href="namespaceCDPL_1_1Chem.html#a1b729368df2d5e54bcaf02a2ffbf6b9b">AtomPredicate</a> &amp;pred, <a class="el" href="classbool.html">bool</a> append=false)</td></tr>
-<tr class="memdesc:ab26fc2c4b6009e3d3bb99522fb14db37"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies every atom of <em>cntnr</em> that does <em>not</em> satisfy <em>pred</em> into the fragment <em>frag</em>.  <a href="namespaceCDPL_1_1Chem.html#ab26fc2c4b6009e3d3bb99522fb14db37">More...</a><br /></td></tr>
+<tr class="memdesc:ab26fc2c4b6009e3d3bb99522fb14db37"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copies every atom of <em>cntnr</em> for which <em>pred</em> returns <code>false</code> into the fragment <em>frag</em>.  <a href="namespaceCDPL_1_1Chem.html#ab26fc2c4b6009e3d3bb99522fb14db37">More...</a><br /></td></tr>
 <tr class="separator:ab26fc2c4b6009e3d3bb99522fb14db37"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac9040802d7cd58b5b5a39e9145fcb43c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Chem_2APIPrefix_8hpp.html#addd1f8801b15c51c9417a3eff3212ade">CDPL_CHEM_API</a> <a class="el" href="classbool.html">bool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceCDPL_1_1Chem.html#ac9040802d7cd58b5b5a39e9145fcb43c">calcCenterOfMass</a> (const <a class="el" href="classCDPL_1_1Chem_1_1AtomContainer.html">AtomContainer</a> &amp;cntnr, const <a class="el" href="namespaceCDPL_1_1Chem.html#adf3061518a4b1246160ae9f098bde308">Atom3DCoordinatesFunction</a> &amp;coords_func, <a class="el" href="namespaceCDPL_1_1Math.html#aa8a89dbb21b68a064b2994de7d6c4d6b">Math::Vector3D</a> &amp;ctr)</td></tr>
 <tr class="memdesc:ac9040802d7cd58b5b5a39e9145fcb43c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes the mass-weighted center of mass of the atoms in <em>cntnr</em>.  <a href="namespaceCDPL_1_1Chem.html#ac9040802d7cd58b5b5a39e9145fcb43c">More...</a><br /></td></tr>
@@ -2610,10 +2610,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:a40a5a00bfbd07a7bda786f966a54ef48"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all explicit ordinary hydrogen atoms from the fragment <em>frag</em>.  <a href="namespaceCDPL_1_1Chem.html#a40a5a00bfbd07a7bda786f966a54ef48">More...</a><br /></td></tr>
 <tr class="separator:a40a5a00bfbd07a7bda786f966a54ef48"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5ab4294717a02ededfc6e1555020ae2a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Chem_2APIPrefix_8hpp.html#addd1f8801b15c51c9417a3eff3212ade">CDPL_CHEM_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceCDPL_1_1Chem.html#a5ab4294717a02ededfc6e1555020ae2a">removeAtomsIf</a> (<a class="el" href="classCDPL_1_1Chem_1_1Fragment.html">Fragment</a> &amp;frag, const <a class="el" href="namespaceCDPL_1_1Chem.html#a1b729368df2d5e54bcaf02a2ffbf6b9b">AtomPredicate</a> &amp;pred)</td></tr>
-<tr class="memdesc:a5ab4294717a02ededfc6e1555020ae2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all atoms of the fragment <em>frag</em> for which the predicate <em>pred</em> returns <code>true</code>.  <a href="namespaceCDPL_1_1Chem.html#a5ab4294717a02ededfc6e1555020ae2a">More...</a><br /></td></tr>
+<tr class="memdesc:a5ab4294717a02ededfc6e1555020ae2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all atoms of the fragment <em>frag</em> for which the predicate function <em>pred</em> returns <code>true</code>.  <a href="namespaceCDPL_1_1Chem.html#a5ab4294717a02ededfc6e1555020ae2a">More...</a><br /></td></tr>
 <tr class="separator:a5ab4294717a02ededfc6e1555020ae2a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a099867e5eb6cd95058033a8bd6b33457"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Chem_2APIPrefix_8hpp.html#addd1f8801b15c51c9417a3eff3212ade">CDPL_CHEM_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceCDPL_1_1Chem.html#a099867e5eb6cd95058033a8bd6b33457">removeAtomsIfNot</a> (<a class="el" href="classCDPL_1_1Chem_1_1Fragment.html">Fragment</a> &amp;frag, const <a class="el" href="namespaceCDPL_1_1Chem.html#a1b729368df2d5e54bcaf02a2ffbf6b9b">AtomPredicate</a> &amp;pred)</td></tr>
-<tr class="memdesc:a099867e5eb6cd95058033a8bd6b33457"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all atoms of the fragment <em>frag</em> for which the predicate <em>pred</em> returns <code>false</code>.  <a href="namespaceCDPL_1_1Chem.html#a099867e5eb6cd95058033a8bd6b33457">More...</a><br /></td></tr>
+<tr class="memdesc:a099867e5eb6cd95058033a8bd6b33457"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all atoms of the fragment <em>frag</em> for which the predicate function <em>pred</em> returns <code>false</code>.  <a href="namespaceCDPL_1_1Chem.html#a099867e5eb6cd95058033a8bd6b33457">More...</a><br /></td></tr>
 <tr class="separator:a099867e5eb6cd95058033a8bd6b33457"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aec85c553d8836254a31e14e7614665f5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Chem_2APIPrefix_8hpp.html#addd1f8801b15c51c9417a3eff3212ade">CDPL_CHEM_API</a> const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceCDPL_1_1Chem.html#aec85c553d8836254a31e14e7614665f5">getName</a> (const <a class="el" href="classCDPL_1_1Chem_1_1MolecularGraph.html">MolecularGraph</a> &amp;molgraph)</td></tr>
 <tr class="memdesc:aec85c553d8836254a31e14e7614665f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the value of the <a class="el" href="namespaceCDPL_1_1Chem_1_1MolecularGraphProperty.html#a25b9dddc25b4dab4e5c18f4d2b897606" title="Specifies the name (or title) of the molecular graph.">Chem::MolecularGraphProperty::NAME</a> property of the molecular graph <em>molgraph</em>.  <a href="namespaceCDPL_1_1Chem.html#aec85c553d8836254a31e14e7614665f5">More...</a><br /></td></tr>
@@ -3246,10 +3246,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:ab8e40b9b023bd2f46c6993d584ddbf82"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds bonds between atoms of the molecule <em>mol</em> whose 3D distance (obtained via <em>coords_func</em>) falls within the covalent-radii sum plus <em>dist_tol</em>.  <a href="namespaceCDPL_1_1Chem.html#ab8e40b9b023bd2f46c6993d584ddbf82">More...</a><br /></td></tr>
 <tr class="separator:ab8e40b9b023bd2f46c6993d584ddbf82"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2184c55e0bc77a086a442882ee31afa5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Chem_2APIPrefix_8hpp.html#addd1f8801b15c51c9417a3eff3212ade">CDPL_CHEM_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceCDPL_1_1Chem.html#a2184c55e0bc77a086a442882ee31afa5">removeAtomsIf</a> (<a class="el" href="classCDPL_1_1Chem_1_1Molecule.html">Molecule</a> &amp;mol, const <a class="el" href="namespaceCDPL_1_1Chem.html#a1b729368df2d5e54bcaf02a2ffbf6b9b">AtomPredicate</a> &amp;pred)</td></tr>
-<tr class="memdesc:a2184c55e0bc77a086a442882ee31afa5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all atoms of the molecule <em>mol</em> for which the predicate <em>pred</em> returns <code>true</code>.  <a href="namespaceCDPL_1_1Chem.html#a2184c55e0bc77a086a442882ee31afa5">More...</a><br /></td></tr>
+<tr class="memdesc:a2184c55e0bc77a086a442882ee31afa5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all atoms of the molecule <em>mol</em> for which the predicate function <em>pred</em> returns <code>true</code>.  <a href="namespaceCDPL_1_1Chem.html#a2184c55e0bc77a086a442882ee31afa5">More...</a><br /></td></tr>
 <tr class="separator:a2184c55e0bc77a086a442882ee31afa5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae31051b354d0cf777243e9bbc14f44ac"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Chem_2APIPrefix_8hpp.html#addd1f8801b15c51c9417a3eff3212ade">CDPL_CHEM_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceCDPL_1_1Chem.html#ae31051b354d0cf777243e9bbc14f44ac">removeAtomsIfNot</a> (<a class="el" href="classCDPL_1_1Chem_1_1Molecule.html">Molecule</a> &amp;mol, const <a class="el" href="namespaceCDPL_1_1Chem.html#a1b729368df2d5e54bcaf02a2ffbf6b9b">AtomPredicate</a> &amp;pred)</td></tr>
-<tr class="memdesc:ae31051b354d0cf777243e9bbc14f44ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all atoms of the molecule <em>mol</em> for which the predicate <em>pred</em> returns <code>false</code>.  <a href="namespaceCDPL_1_1Chem.html#ae31051b354d0cf777243e9bbc14f44ac">More...</a><br /></td></tr>
+<tr class="memdesc:ae31051b354d0cf777243e9bbc14f44ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes all atoms of the molecule <em>mol</em> for which the predicate function <em>pred</em> returns <code>false</code>.  <a href="namespaceCDPL_1_1Chem.html#ae31051b354d0cf777243e9bbc14f44ac">More...</a><br /></td></tr>
 <tr class="separator:ae31051b354d0cf777243e9bbc14f44ac"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a30783fadce11671d43d5c527e198681c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="Chem_2APIPrefix_8hpp.html#addd1f8801b15c51c9417a3eff3212ade">CDPL_CHEM_API</a> std::size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceCDPL_1_1Chem.html#a30783fadce11671d43d5c527e198681c">editSubstructures</a> (<a class="el" href="classCDPL_1_1Chem_1_1Molecule.html">Molecule</a> &amp;mol, const std::string &amp;search_ptns, const std::string &amp;result_ptn, const std::string &amp;exclude_ptns=std::string())</td></tr>
 <tr class="memdesc:a30783fadce11671d43d5c527e198681c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Edits the molecule <em>mol</em> by replacing all substructures matching the <em>SMARTS</em> search patterns in <em>search_ptns</em> with the <em>SMILES</em> replacement pattern <em>result_ptn</em>, optionally skipping matches that also match <em>exclude_ptns</em>.  <a href="namespaceCDPL_1_1Chem.html#a30783fadce11671d43d5c527e198681c">More...</a><br /></td></tr>
@@ -6223,12 +6223,12 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Copies every atom of <em>cntnr</em> that satisfies <em>pred</em> into the molecule <em>mol</em>. </p>
+<p>Copies every atom of <em>cntnr</em> for which <em>pred</em> returns <code>true</code> into the molecule <em>mol</em>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">cntnr</td><td>The source atom container. </td></tr>
     <tr><td class="paramname">mol</td><td>The target molecule. </td></tr>
-    <tr><td class="paramname">pred</td><td>The predicate evaluated for each atom. Only atoms for which it returns <code>true</code> are copied. </td></tr>
+    <tr><td class="paramname">pred</td><td>The predicate function evaluated for each atom. </td></tr>
     <tr><td class="paramname">append</td><td>If <code>true</code>, atoms are appended to <em>mol</em>. Otherwise, <em>mol</em> is cleared first. </td></tr>
   </table>
   </dd>
@@ -6274,12 +6274,12 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Copies every atom of <em>cntnr</em> that satisfies <em>pred</em> into the fragment <em>frag</em>. </p>
+<p>Copies every atom of <em>cntnr</em> for which <em>pred</em> returns <code>true</code> into the fragment <em>frag</em>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">cntnr</td><td>The source atom container. </td></tr>
     <tr><td class="paramname">frag</td><td>The target fragment. </td></tr>
-    <tr><td class="paramname">pred</td><td>The predicate evaluated for each atom. Only atoms for which it returns <code>true</code> are copied. </td></tr>
+    <tr><td class="paramname">pred</td><td>The predicate function evaluated for each atom. </td></tr>
     <tr><td class="paramname">append</td><td>If <code>true</code>, atoms are appended to <em>frag</em>. Otherwise, <em>frag</em> is cleared first. </td></tr>
   </table>
   </dd>
@@ -6325,12 +6325,12 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Copies every atom of <em>cntnr</em> that does <em>not</em> satisfy <em>pred</em> into the molecule <em>mol</em>. </p>
+<p>Copies every atom of <em>cntnr</em> for which <em>pred</em> returns <code>false</code> into the molecule <em>mol</em>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">cntnr</td><td>The source atom container. </td></tr>
     <tr><td class="paramname">mol</td><td>The target molecule. </td></tr>
-    <tr><td class="paramname">pred</td><td>The predicate evaluated for each atom. Only atoms for which it returns <code>false</code> are copied. </td></tr>
+    <tr><td class="paramname">pred</td><td>The predicate function evaluated for each atom. </td></tr>
     <tr><td class="paramname">append</td><td>If <code>true</code>, atoms are appended to <em>mol</em>. Otherwise, <em>mol</em> is cleared first. </td></tr>
   </table>
   </dd>
@@ -6376,12 +6376,12 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>Copies every atom of <em>cntnr</em> that does <em>not</em> satisfy <em>pred</em> into the fragment <em>frag</em>. </p>
+<p>Copies every atom of <em>cntnr</em> for which <em>pred</em> returns <code>false</code> into the fragment <em>frag</em>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">cntnr</td><td>The source atom container. </td></tr>
     <tr><td class="paramname">frag</td><td>The target fragment. </td></tr>
-    <tr><td class="paramname">pred</td><td>The predicate evaluated for each atom. Only atoms for which it returns <code>false</code> are copied. </td></tr>
+    <tr><td class="paramname">pred</td><td>The predicate function evaluated for each atom. </td></tr>
     <tr><td class="paramname">append</td><td>If <code>true</code>, atoms are appended to <em>frag</em>. Otherwise, <em>frag</em> is cleared first. </td></tr>
   </table>
   </dd>
@@ -22283,11 +22283,11 @@ template&lt;typename AtomType , typename AtomOutputIterator , typename BondOutpu
       </table>
 </div><div class="memdoc">
 
-<p>Removes all atoms of the fragment <em>frag</em> for which the predicate <em>pred</em> returns <code>true</code>. </p>
+<p>Removes all atoms of the fragment <em>frag</em> for which the predicate function <em>pred</em> returns <code>true</code>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">frag</td><td>The fragment to filter in place. </td></tr>
-    <tr><td class="paramname">pred</td><td>The atom predicate to evaluate. </td></tr>
+    <tr><td class="paramname">pred</td><td>The atom predicate function to evaluate. </td></tr>
   </table>
   </dd>
 </dl>
@@ -22320,11 +22320,11 @@ template&lt;typename AtomType , typename AtomOutputIterator , typename BondOutpu
       </table>
 </div><div class="memdoc">
 
-<p>Removes all atoms of the fragment <em>frag</em> for which the predicate <em>pred</em> returns <code>false</code>. </p>
+<p>Removes all atoms of the fragment <em>frag</em> for which the predicate function <em>pred</em> returns <code>false</code>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">frag</td><td>The fragment to filter in place. </td></tr>
-    <tr><td class="paramname">pred</td><td>The atom predicate to evaluate. </td></tr>
+    <tr><td class="paramname">pred</td><td>The atom predicate function to evaluate. </td></tr>
   </table>
   </dd>
 </dl>
@@ -29396,17 +29396,18 @@ template&lt;typename AtomType , typename AtomOutputIterator , typename BondOutpu
 
 <p>Builds the molecule <em>result_mol</em> from the molecular graph <em>molgraph</em> by replacing all substructures matching the <em>SMARTS</em> patterns in <em>search_ptns</em> with <em>result_ptn</em>. </p>
 <p>A molecule editing operation is specified via a string of one or more <em>SMARTS</em> patterns (<em>search_ptns</em>) describing the substructures to edit, optional substructure exclude patterns (<em>exclude_ptns</em>) and a <em>SMILES</em> string (<em>result_ptn</em>) encoding the specific atom and bond modifications to perform. If multiple search and/or exclude patterns are specified then they need to be separated by a whitespace character.</p>
-<p>In the substructure search pattern(s), any atoms to be edited and/or atoms connected by bonds to be modified must be labeled by a unique non-zero integer number (by means of a colon followed the integer number at the end of the <em>SMARTS</em> atom specification). These numeric ids are used to establish an unambiguous mapping between the atoms/bonds of the search pattern and the <em>SMILES</em> string encoding the editing instructions. As mentioned above, the atom/bond editing operations are all specified by means of a simple <em>SMILES</em> string. For the purpose of substructure editing, the <em>SMILES</em> format has been extended by additional atom type and bond order symbols that allow to mark atom/bonds for deletion or act as a 'do not change' marker for atom type or bond order.</p>
+<p>In the substructure search pattern(s), any atoms to be edited and/or atoms connected by bonds to be modified must be labeled by a unique non-zero integer number (by means of a colon followed the integer number at the end of the <em>SMARTS</em> atom specification). These numeric identifiers are used to establish an unambiguous mapping between the atoms/bonds of the search pattern and the <em>SMILES</em> string encoding the editing instructions. As mentioned above, the atom/bond editing operations are all specified by means of a simple <em>SMILES</em> string. For the purpose of substructure editing, the <em>SMILES</em> format has been extended by additional atom type and bond order symbols that allow to mark atom/bonds for deletion or act as a 'do not change' marker for atom type or bond order.</p>
 <p>Editing result <em>SMILES</em> strings have to be composed according to the following rules:</p><ul>
-<li>Atoms of the molecule matching labeled search pattern atoms are referenced by their numeric id (likewise specified by means of a colon followed by the integer number at the end of the <em>SMILES</em> atom specification)</li>
+<li>Atoms of the molecule matching labeled search pattern atoms are referenced by their numeric identifier (likewise specified by means of a colon followed by the integer number at the end of the <em>SMILES</em> atom specification)</li>
 <li>A bond between two labeled atoms in the result <em>SMILES</em> string will be mapped to the bond of the molecule that matched the corresponding bond of the search pattern</li>
-<li>If such a bond of the molecule does not exist it will be created with the specified bond order</li>
+<li>If such a bond of the molecule does not exist it will be created with the specified bond order and configuration</li>
 <li>A molecule bond connecting two atoms that match labeled search pattern atoms which is not occurring in the result <em>SMILES</em> string will be left unchanged</li>
 <li>A molecule atom matching a labeled search pattern atom which is not occurring in the result <em>SMILES</em> string will be left unchanged</li>
-<li>A labeled atom in the result <em>SMILES</em> string with a numeric id that does not occur in the search pattern will be created with specified properties (symbol, form. charge, isotope, chirality, ...)</li>
+<li>A labeled atom in the result <em>SMILES</em> string with a numeric identifier that does not occur in the search pattern will be created with specified properties (symbol, form. charge, isotope, chirality, ...)</li>
 <li>Any unlabeled atoms in the result <em>SMILES</em> string will be created with the specified properties (symbol, form. charge, isotope, chirality, ...)</li>
-<li>Bonds to/between unlabeled result <em>SMILES</em> string atoms will be created with the specified bond order</li>
+<li>Bonds to/between unlabeled result <em>SMILES</em> string atoms will be created with the specified bond order and configuration</li>
 <li>For a mapped molecule atom only those properties (symbol, form. charge, isotope, chirality, ...) that were specified for the corresponding result <em>SMILES</em> string atom will be modified</li>
+<li>For a mapped molecule bond only those properties (order and configuration) that were specified for the corresponding result <em>SMILES</em> string bond will be modified</li>
 <li>The special result <em>SMILES</em> string atom type symbol <code>x</code> (only valid in brackets) results in the removal of the mapped molecule atom including any incident bonds</li>
 <li>The special result <em>SMILES</em> string atom type symbol <code>~</code> (only valid in brackets) indicates that the type of the mapped molecule atom shall be left unchanged</li>
 <li>The special result <em>SMILES</em> string bond order symbol <code>x</code> results in the removal of the mapped molecule bond</li>
@@ -29672,11 +29673,11 @@ template&lt;typename AtomType , typename AtomOutputIterator , typename BondOutpu
       </table>
 </div><div class="memdoc">
 
-<p>Removes all atoms of the molecule <em>mol</em> for which the predicate <em>pred</em> returns <code>true</code>. </p>
+<p>Removes all atoms of the molecule <em>mol</em> for which the predicate function <em>pred</em> returns <code>true</code>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">mol</td><td>The molecule to filter in place. </td></tr>
-    <tr><td class="paramname">pred</td><td>The atom predicate to evaluate. </td></tr>
+    <tr><td class="paramname">pred</td><td>The atom predicate function to evaluate. </td></tr>
   </table>
   </dd>
 </dl>
@@ -29709,11 +29710,11 @@ template&lt;typename AtomType , typename AtomOutputIterator , typename BondOutpu
       </table>
 </div><div class="memdoc">
 
-<p>Removes all atoms of the molecule <em>mol</em> for which the predicate <em>pred</em> returns <code>false</code>. </p>
+<p>Removes all atoms of the molecule <em>mol</em> for which the predicate function <em>pred</em> returns <code>false</code>. </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">mol</td><td>The molecule to filter in place. </td></tr>
-    <tr><td class="paramname">pred</td><td>The atom predicate to evaluate. </td></tr>
+    <tr><td class="paramname">pred</td><td>The atom predicate function to evaluate. </td></tr>
   </table>
   </dd>
 </dl>
@@ -29760,17 +29761,18 @@ template&lt;typename AtomType , typename AtomOutputIterator , typename BondOutpu
 
 <p>Edits the molecule <em>mol</em> by replacing all substructures matching the <em>SMARTS</em> search patterns in <em>search_ptns</em> with the <em>SMILES</em> replacement pattern <em>result_ptn</em>, optionally skipping matches that also match <em>exclude_ptns</em>. </p>
 <p>A molecule editing operation is specified via a string of one or more <em>SMARTS</em> patterns (<em>search_ptns</em>) describing the substructures to edit, optional substructure exclude patterns (<em>exclude_ptns</em>) and a <em>SMILES</em> string (<em>result_ptn</em>) encoding the specific atom and bond modifications to perform. If multiple search and/or exclude patterns are specified then they need to be separated by a whitespace character.</p>
-<p>In the substructure search pattern(s), any atoms to be edited and/or atoms connected by bonds to be modified must be labeled by a unique non-zero integer number (by means of a colon followed the integer number at the end of the <em>SMARTS</em> atom specification). These numeric ids are used to establish an unambiguous mapping between the atoms/bonds of the search pattern and the <em>SMILES</em> string encoding the editing instructions. As mentioned above, the atom/bond editing operations are all specified by means of a simple <em>SMILES</em> string. For the purpose of substructure editing, the <em>SMILES</em> format has been extended by additional atom type and bond order symbols that allow to mark atom/bonds for deletion or act as a 'do not change' marker for atom type or bond order.</p>
+<p>In the substructure search pattern(s), any atoms to be edited and/or atoms connected by bonds to be modified must be labeled by a unique non-zero integer number (by means of a colon followed the integer number at the end of the <em>SMARTS</em> atom specification). These numeric identifiers are used to establish an unambiguous mapping between the atoms/bonds of the search pattern and the <em>SMILES</em> string encoding the editing instructions. As mentioned above, the atom/bond editing operations are all specified by means of a simple <em>SMILES</em> string. For the purpose of substructure editing, the <em>SMILES</em> format has been extended by additional atom type and bond order symbols that allow to mark atom/bonds for deletion or act as a 'do not change' marker for atom type or bond order.</p>
 <p>Editing result <em>SMILES</em> strings have to be composed according to the following rules:</p><ul>
-<li>Atoms of the molecule matching labeled search pattern atoms are referenced by their numeric id (likewise specified by means of a colon followed by the integer number at the end of the <em>SMILES</em> atom specification)</li>
+<li>Atoms of the molecule matching labeled search pattern atoms are referenced by their numeric identifier (likewise specified by means of a colon followed by the integer number at the end of the <em>SMILES</em> atom specification)</li>
 <li>A bond between two labeled atoms in the result <em>SMILES</em> string will be mapped to the bond of the molecule that matched the corresponding bond of the search pattern</li>
-<li>If such a bond of the molecule does not exist it will be created with the specified bond order</li>
+<li>If such a bond of the molecule does not exist it will be created with the specified bond order and configuration</li>
 <li>A molecule bond connecting two atoms that match labeled search pattern atoms which is not occurring in the result <em>SMILES</em> string will be left unchanged</li>
 <li>A molecule atom matching a labeled search pattern atom which is not occurring in the result <em>SMILES</em> string will be left unchanged</li>
-<li>A labeled atom in the result <em>SMILES</em> string with a numeric id that does not occur in the search pattern will be created with specified properties (symbol, form. charge, isotope, chirality, ...)</li>
+<li>A labeled atom in the result <em>SMILES</em> string with a numeric identifier that does not occur in the search pattern will be created with specified properties (symbol, form. charge, isotope, chirality, ...)</li>
 <li>Any unlabeled atoms in the result <em>SMILES</em> string will be created with the specified properties (symbol, form. charge, isotope, chirality, ...)</li>
-<li>Bonds to/between unlabeled result <em>SMILES</em> string atoms will be created with the specified bond order</li>
+<li>Bonds to/between unlabeled result <em>SMILES</em> string atoms will be created with the specified bond order and configuration</li>
 <li>For a mapped molecule atom only those properties (symbol, form. charge, isotope, chirality, ...) that were specified for the corresponding result <em>SMILES</em> string atom will be modified</li>
+<li>For a mapped molecule bond only those properties (order and configuration) that were specified for the corresponding result <em>SMILES</em> string bond will be modified</li>
 <li>The special result <em>SMILES</em> string atom type symbol <code>x</code> (only valid in brackets) results in the removal of the mapped molecule atom including any incident bonds</li>
 <li>The special result <em>SMILES</em> string atom type symbol <code>~</code> (only valid in brackets) indicates that the type of the mapped molecule atom shall be left unchanged</li>
 <li>The special result <em>SMILES</em> string bond order symbol <code>x</code> results in the removal of the mapped molecule bond</li>
